@@ -1,0 +1,2086 @@
+/* ============================================================
+   JOOD PRIVILEGE PROGRAM
+   QATAR FOUNDATION - PHASE II
+
+   SCREEN 02 - MORNING WELCOME SCREEN
+   REVISION: R06 (R02-R05 layout retained)
+   ============================================================ */
+
+
+/* ============================================================
+   01. FONT AND GLOBAL RESET
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('./fonts.css');
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    display: block;
+    border: 0;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ============================================================
+   02. MAIN MORNING CONTAINER
+   ============================================================ */
+
+.morning {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    container-type: inline-size;
+
+    color: #063F34;
+
+    background:
+
+        radial-gradient(
+            ellipse at 95% 5%,
+            #DEE1FA 0%,
+            transparent 42%
+        ),
+
+        radial-gradient(
+            ellipse at 100% 44%,
+            #EEE5FC 0%,
+            transparent 35%
+        ),
+
+        linear-gradient(
+            145deg,
+            #FAF6FB 0%,
+            #F8F6FC 30%,
+            #FFFCFD 60%,
+            #F8F4FC 100%
+        );
+}
+
+
+/* ============================================================
+   03. MOBILE STATUS BAR
+   ============================================================ */
+
+.status {
+
+    position: absolute;
+
+    top: 1.65%;
+    left: 8%;
+    right: 5.2%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #080B0C;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4cqw;
+    font-weight: 700;
+
+    line-height: 1;
+
+    z-index: 20;
+}
+
+.status b {
+    font-weight: 700;
+}
+
+.status svg {
+
+    display: block;
+
+    width: 20%;
+    height: auto;
+
+    overflow: visible;
+}
+
+
+/* ============================================================
+   04. HEADER BRANDING
+   ============================================================ */
+
+header {
+
+    position: absolute;
+
+    top: 5.25%;
+    left: 4.7%;
+    right: 4%;
+
+    height: 6%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 2.6cqw;
+
+    z-index: 15;
+}
+
+header > img {
+
+    display: block;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+header > img:first-child {
+
+    width: 18%;
+}
+
+header > img:nth-of-type(2) {
+
+    width: 21%;
+}
+
+
+/* Brand separator */
+
+header > span {
+
+    flex-shrink: 0;
+
+    width: 1px;
+    height: 92%;
+
+    background: linear-gradient(
+        to bottom,
+        #53665E,
+        #53665E
+    );
+
+    opacity: 0.9;
+}
+
+
+/* ============================================================
+   05. DOHA LOCATION BADGE
+   ============================================================ */
+
+.location {
+
+    margin-inline-start: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    gap: 1.7cqw;
+
+    min-height: 8cqw;
+
+    padding: 1.6cqw 3cqw;
+
+    border-radius: 12cqw;
+
+    background: linear-gradient(
+        135deg,
+        rgba(218, 229, 234, 0.92),
+        rgba(215, 216, 230, 0.85)
+    );
+
+    color: #102C26;
+
+    font-size: 3.15cqw;
+    font-weight: 700;
+
+    letter-spacing: -0.10cqw;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 0.2cqw 0.3cqw rgba(0, 0, 0, 0.06);
+}
+
+.location svg {
+
+    display: block;
+
+    width: 4.1cqw;
+    height: 4.1cqw;
+
+    flex-shrink: 0;
+
+    fill: none;
+
+    stroke: currentColor;
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ============================================================
+   06. QATAR FOUNDATION MORNING ARCHITECTURE
+   ============================================================ */
+
+.hero {
+
+    position: absolute;
+
+    top: 10.9%;
+    left: 0;
+    right: 0;
+
+    height: 31.1%;
+
+    background-image:
+        url('../assets/morning-hero.webp');
+
+    background-repeat: no-repeat;
+
+    background-position: center bottom;
+
+    background-size: 100% 100%;
+
+    /*
+       Blend the upper sky into the header background
+       without a visible rectangular boundary.
+    */
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.45) 2.5%,
+        #000000 6%,
+        #000000 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.45) 2.5%,
+        #000000 6%,
+        #000000 100%
+    );
+
+    z-index: 1;
+}
+
+
+/* ============================================================
+   07. HERO WAVE TRANSITION
+
+   Reserved for the dedicated decorative SVG.
+   ============================================================ */
+
+.hero-waves {
+
+    position: absolute;
+
+    top: 33.7%;
+    left: 0;
+
+    width: 100%;
+    height: 9%;
+
+    object-fit: fill;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* ============================================================
+   08. WELCOME CONTENT
+   ============================================================ */
+
+.welcome {
+
+    position: absolute;
+
+    top: 41.35%;
+
+    left: 5.8%;
+    right: 4%;
+
+    z-index: 5;
+
+    color: #063F34;
+
+    font-size: 4.05cqw;
+    font-weight: 600;
+
+    line-height: 1.18;
+
+    letter-spacing: -0.12cqw;
+}
+
+
+/* ============================================================
+   09. JOOD MORNING MAIN HEADING
+   ============================================================ */
+
+.welcome h1 {
+
+    margin:
+
+        1.8cqw
+        0
+        0.8cqw;
+
+    padding: 0;
+
+    color: #003F33;
+
+    font-family:
+        'Plus Jakarta Sans',
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 9.55cqw;
+    font-weight: 800;
+
+    letter-spacing: -0.48cqw;
+
+    line-height: 1.03;
+
+    white-space: nowrap;
+}
+
+
+/* Morning orange highlight */
+
+.welcome em {
+
+    font-style: normal;
+
+    color: #FF7100;
+}
+
+
+/* ============================================================
+   10. WELCOME DESCRIPTION
+   ============================================================ */
+
+.welcome p {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #52645E;
+
+    font-size: 4cqw;
+    font-weight: 500;
+
+    letter-spacing: -0.08cqw;
+
+    line-height: 1.16;
+}
+
+
+/* ============================================================
+   11. MORNING PROGRESS INDICATOR
+   ============================================================ */
+
+.progress {
+
+    position: relative;
+
+    margin-top: 3.3cqw;
+
+    width: 37%;
+    height: 1.15cqw;
+
+    border-radius: 10cqw;
+
+    background: #D7D7D7;
+
+    overflow: hidden;
+}
+
+.progress i {
+
+    position: relative;
+
+    display: block;
+
+    width: 60%;
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        #A60083 0%,
+        #B00085 40%,
+        #E90079 41%,
+        #E90079 60%,
+        #FF6836 61%,
+        #FF6836 100%
+    );
+}
+
+
+/* ============================================================
+   12. PROMOTIONAL OFFER CAROUSEL
+   ============================================================ */
+
+.offers {
+
+    position: absolute;
+
+    top: 57.05%;
+
+    left: 0;
+    right: 0;
+
+    height: 20.1%;
+
+    z-index: 6;
+}
+
+.cards {
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 2.1cqw;
+
+    width: 100%;
+    height: 100%;
+
+    padding:
+
+        0
+        3.4cqw
+        4.5cqw;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+
+    -ms-overflow-style: none;
+
+    scroll-snap-type: x mandatory;
+
+    scroll-padding-inline-start: 3.4cqw;
+
+    overscroll-behavior-inline: contain;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+.cards::-webkit-scrollbar {
+
+    display: none;
+}
+
+
+/* ============================================================
+   13. OFFER CARD - COMMON STYLE
+   ============================================================ */
+
+.card {
+
+    position: relative;
+
+    flex: none;
+
+    height: 100%;
+
+    border: 0.35cqw solid #FFFFFF;
+
+    border-radius: 5.3cqw;
+
+    overflow: hidden;
+
+    scroll-snap-align: start;
+
+    background: #EDE9F0;
+
+    box-shadow:
+
+        0 2.2cqw 3.4cqw rgba(103, 51, 125, 0.23),
+
+        0 0.7cqw 1.5cqw rgba(99, 54, 92, 0.10);
+
+    transition:
+
+        transform 0.2s ease,
+
+        box-shadow 0.2s ease;
+}
+
+.card img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: fill;
+}
+
+.card:active {
+
+    transform: scale(0.985);
+}
+
+
+/* ============================================================
+   14. CARIBOU COFFEE OFFER
+   ============================================================ */
+
+.coffee {
+
+    width: 73.2cqw;
+}
+
+
+/* ============================================================
+   15. NIKE OFFER
+   ============================================================ */
+
+.nike {
+
+    width: 23cqw;
+
+    height: 94%;
+
+    margin-top: 1.2cqw;
+
+    border-radius: 5cqw;
+}
+
+
+/* ============================================================
+   16. ADDITIONAL OFFER CARD
+   ============================================================ */
+
+.extra {
+
+    width: 65cqw;
+
+    display: grid;
+
+    place-items: center;
+
+    padding: 4cqw;
+
+    background: linear-gradient(
+        135deg,
+        #07594A,
+        #003D32
+    );
+
+    color: #FFFFFF;
+
+    text-decoration: none;
+
+    font-size: 5cqw;
+    font-weight: 700;
+}
+
+
+/* ============================================================
+   17. CAROUSEL PAGINATION DOTS
+   ============================================================ */
+
+.dots {
+
+    position: absolute;
+
+    top: 77.25%;
+
+    left: 0;
+    right: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 1.8cqw;
+
+    z-index: 8;
+}
+
+.dots button {
+
+    display: block;
+
+    width: 1.95cqw;
+    height: 1.95cqw;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #C7C8C8;
+
+    cursor: pointer;
+
+    transition:
+
+        background 0.2s ease,
+
+        transform 0.2s ease;
+}
+
+.dots button.active,
+.dots .active {
+
+    background: #00483C;
+}
+
+.dots button:active {
+
+    transform: scale(1.15);
+}
+
+
+/* ============================================================
+   18. OFFER CATEGORY NAVIGATION
+   ============================================================ */
+
+.categories {
+
+    position: absolute;
+
+    top: 80.05%;
+
+    left: 6.8%;
+    right: 6.8%;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 3.1cqw;
+
+    z-index: 8;
+}
+
+.categories a {
+
+    flex: 1;
+
+    min-width: 0;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    color: #101414;
+
+    font-family:
+        'Plus Jakarta Sans',
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 2.35cqw;
+    font-weight: 600;
+
+    letter-spacing: -0.08cqw;
+
+    line-height: 1.3;
+
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   19. CATEGORY ICON CONTAINERS
+   ============================================================ */
+
+.categories a span {
+
+    display: grid;
+
+    place-items: center;
+
+    width: 100%;
+    height: 9.6cqw;
+
+    margin-bottom: 1.3cqw;
+
+    border-radius: 3.6cqw;
+
+    background: linear-gradient(
+        145deg,
+        #E9EEEC,
+        #E5EBE9
+    );
+
+    color: #00483C;
+
+    transition:
+
+        background 0.2s ease,
+
+        transform 0.2s ease;
+}
+
+.categories a:hover span {
+
+    background: #DCE9E3;
+}
+
+.categories a:active span {
+
+    transform: scale(0.94);
+}
+
+
+/* Category SVG icons */
+
+.categories svg {
+
+    display: block;
+
+    width: 5.8cqw;
+    height: 5.8cqw;
+
+    fill: none;
+
+    stroke: currentColor;
+    stroke-width: 1.6;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ============================================================
+   20. CONTINUE BUTTON
+   ============================================================ */
+
+.continue {
+
+    position: absolute;
+
+    top: 90.3%;
+
+    left: 5.4%;
+    right: 5.4%;
+
+    height: 5.7%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 3.2cqw;
+
+    border: 0.3cqw solid #FFFFFF;
+
+    border-radius: 12cqw;
+
+    background: linear-gradient(
+        115deg,
+        #005244 0%,
+        #00483C 50%,
+        #004337 100%
+    );
+
+    color: #FFFFFF;
+
+    text-decoration: none;
+
+    font-family:
+        'Plus Jakarta Sans',
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 4.15cqw;
+    font-weight: 700;
+
+    letter-spacing: -0.10cqw;
+
+    box-shadow:
+
+        inset 0 0.15cqw 0.2cqw rgba(255, 255, 255, 0.15),
+
+        0 0.2cqw 0.4cqw rgba(0, 0, 0, 0.04);
+
+    z-index: 12;
+
+    transition:
+
+        background 0.2s ease,
+
+        transform 0.2s ease;
+}
+
+.continue:hover {
+
+    background: linear-gradient(
+        115deg,
+        #086454,
+        #00483C
+    );
+}
+
+.continue:active {
+
+    transform: scale(0.985);
+}
+
+
+/* ============================================================
+   21. CONTINUE ARROW
+   ============================================================ */
+
+.arrow {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 6.5cqw;
+    font-weight: 400;
+
+    line-height: 1;
+}
+
+.arrow svg {
+
+    width: 5cqw;
+    height: 5cqw;
+
+    fill: none;
+
+    stroke: currentColor;
+    stroke-width: 2.5;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ============================================================
+   22. BOTTOM DECORATIVE WAVES
+   ============================================================ */
+
+.bottom {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 23%;
+
+    object-fit: fill;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+/*
+   The new external bottom-wave asset will use
+   this class when morning.html is updated.
+*/
+
+.bottom-waves {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 23%;
+
+    object-fit: fill;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* ============================================================
+   23. DARK MODE - MAIN BACKGROUND
+   ============================================================ */
+
+.dark .morning {
+
+    color: #F1F6F4;
+
+    background:
+
+        radial-gradient(
+            ellipse at 100% 0%,
+            #34344E,
+            transparent 45%
+        ),
+
+        linear-gradient(
+            145deg,
+            #152A28 0%,
+            #171F2D 50%,
+            #151D29 100%
+        );
+}
+
+
+/* Dark mode status bar */
+
+.dark .status {
+
+    color: #FFFFFF;
+}
+
+
+/* Dark mode branding */
+
+.dark header > img:first-child {
+
+    filter: brightness(0) invert(1);
+}
+
+.dark header > span {
+
+    background: rgba(255, 255, 255, 0.35);
+}
+
+
+/* Dark mode location badge */
+
+.dark .location {
+
+    background: linear-gradient(
+        135deg,
+        #29443F,
+        #263744
+    );
+
+    color: #E1F3ED;
+}
+
+
+/* Dark mode architecture */
+
+.dark .hero {
+
+    filter:
+
+        brightness(0.72)
+
+        saturate(0.85);
+}
+
+.dark .hero-waves {
+
+    filter: brightness(0.65);
+}
+
+
+/* Dark mode welcome content */
+
+.dark .welcome,
+.dark .welcome h1 {
+
+    color: #F1F6F4;
+}
+
+.dark .welcome em {
+
+    color: #FF922E;
+}
+
+.dark .welcome p {
+
+    color: #CBD6D3;
+}
+
+
+/* Dark mode progress */
+
+.dark .progress {
+
+    background: rgba(255, 255, 255, 0.20);
+}
+
+
+/* Dark mode promotional cards */
+
+.dark .card {
+
+    border-color: rgba(255, 255, 255, 0.55);
+
+    box-shadow:
+
+        0 2cqw 4cqw rgba(0, 0, 0, 0.35);
+}
+
+
+/* Dark mode carousel indicators */
+
+.dark .dots button {
+
+    background: #687471;
+}
+
+.dark .dots button.active,
+.dark .dots .active {
+
+    background: #A9E3D0;
+}
+
+
+/* Dark mode categories */
+
+.dark .categories a {
+
+    color: #FFFFFF;
+}
+
+.dark .categories a span {
+
+    background: linear-gradient(
+        145deg,
+        #29413E,
+        #263B3B
+    );
+
+    color: #DDF4EC;
+}
+
+
+/* Dark mode Continue button */
+
+.dark .continue {
+
+    border-color: rgba(255, 255, 255, 0.35);
+
+    background: linear-gradient(
+        135deg,
+        #08705D,
+        #00483C
+    );
+}
+
+
+/* Dark mode decorative waves */
+
+.dark .bottom,
+.dark .bottom-waves {
+
+    opacity: 0.25;
+}
+
+
+/* ============================================================
+   24. ARABIC / RIGHT TO LEFT SUPPORT
+   ============================================================ */
+
+[dir="rtl"] .morning {
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+}
+
+[dir="rtl"] .status {
+
+    direction: rtl;
+}
+
+[dir="rtl"] header {
+
+    direction: rtl;
+}
+
+[dir="rtl"] .welcome {
+
+    text-align: right;
+
+    left: 4%;
+    right: 5.8%;
+
+    letter-spacing: 0;
+}
+
+[dir="rtl"] .welcome h1 {
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+
+    font-size: 10.8cqw;
+
+    letter-spacing: 0;
+
+    line-height: 1.2;
+}
+
+[dir="rtl"] .welcome p {
+
+    font-size: 3.8cqw;
+
+    letter-spacing: 0;
+}
+
+[dir="rtl"] .progress i {
+
+    margin-left: auto;
+
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .cards {
+
+    direction: rtl;
+}
+
+[dir="rtl"] .categories {
+
+    direction: rtl;
+}
+
+[dir="rtl"] .categories a {
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+
+    font-size: 2.2cqw;
+
+    letter-spacing: 0;
+}
+
+[dir="rtl"] .continue {
+
+    direction: rtl;
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+}
+
+[dir="rtl"] .arrow {
+
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .bottom,
+[dir="rtl"] .bottom-waves {
+
+    transform: scaleX(-1);
+}
+
+
+/* ============================================================
+   25. KEYBOARD ACCESSIBILITY
+   ============================================================ */
+
+a:focus-visible,
+button:focus-visible {
+
+    outline: 0.6cqw solid #FF8B36;
+
+    outline-offset: 0.5cqw;
+}
+
+
+/* ============================================================
+   26. REDUCED MOTION SUPPORT
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ============================================================
+   MORNING SCREEN - R03
+   HERO TRANSITION AND TYPOGRAPHY CORRECTIONS
+   ============================================================ */
+
+.hero {
+    top: 10.9%;
+    height: 31.1%;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        #000 6%,
+        #000 85%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        #000 6%,
+        #000 85%,
+        transparent 100%
+    );
+}
+
+
+/* Hero wave transition */
+
+.hero-waves {
+    top: 33.8%;
+    height: 9.5%;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 65%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 65%,
+        transparent 100%
+    );
+}
+
+
+/* Welcome message */
+
+.welcome {
+    top: 41.7%;
+    left: 5.8%;
+    right: 4%;
+
+    font-size: 4.05cqw;
+    font-weight: 600;
+    letter-spacing: -0.10cqw;
+    line-height: 1.2;
+}
+
+
+/* Main heading */
+
+.welcome h1 {
+    font-size: 9.6cqw;
+    font-weight: 800;
+    letter-spacing: -0.35cqw;
+
+    margin-top: 1.8cqw;
+    margin-bottom: 0.9cqw;
+
+    line-height: 1.05;
+}
+
+
+/* Space between JOOD and Morning */
+
+.welcome h1 em {
+    display: inline-block;
+    margin-inline-start: 0.7cqw;
+    color: #ff7100;
+}
+
+
+/* Description */
+
+.welcome p {
+    font-size: 4cqw;
+    font-weight: 400;
+    line-height: 1.17;
+    letter-spacing: -0.07cqw;
+    color: #52645e;
+}
+
+
+/* Progress indicator */
+
+.progress {
+    margin-top: 3.2cqw;
+    width: 33.5%;
+    height: 1.05cqw;
+    border-radius: 10cqw;
+    background: #d7d7d7;
+}
+
+
+/* Arabic heading */
+
+[dir="rtl"] .welcome h1 {
+    font-size: 10.8cqw;
+    letter-spacing: 0;
+}
+
+
+/* Dark mode */
+
+.dark .welcome p {
+    color: #cbd6d3;
+}
+
+.dark .welcome h1 em {
+    color: #ff922e;
+}
+
+/* ============================================================
+   JOOD PRIVILEGE PROGRAM
+   QATAR FOUNDATION - PHASE II
+
+   SCREEN 02 - MORNING WELCOME
+   REVISION R05 - PREMIUM DARK THEME
+
+   Supports English and Arabic.
+   Does not modify light theme.
+   ============================================================ */
+
+
+/* ============================================================
+   01. DARK THEME COLOUR PALETTE
+   ============================================================ */
+
+html.dark .morning {
+
+    --dark-background: #002725;
+    --dark-background-deep: #001E20;
+
+    --dark-teal: #06413F;
+    --dark-teal-light: #17605B;
+
+    --dark-text-primary: #F7FAFA;
+    --dark-text-secondary: #A9C2C3;
+
+    --dark-orange: #FF7100;
+    --dark-gold: #FFB400;
+
+    --dark-border: rgba(151, 222, 211, 0.22);
+
+    background:
+        radial-gradient(
+            ellipse at 50% 44%,
+            rgba(0, 77, 66, 0.30),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 0% 100%,
+            rgba(0, 111, 95, 0.30),
+            transparent 35%
+        ),
+        linear-gradient(
+            155deg,
+            #002D2D 0%,
+            #002725 38%,
+            #001F21 75%,
+            #002B29 100%
+        );
+
+    color: var(--dark-text-primary);
+}
+
+
+/* ============================================================
+   02. MOBILE STATUS BAR
+   ============================================================ */
+
+html.dark .status {
+
+    color: #FFFFFF;
+
+    text-shadow:
+        0 0 1cqw rgba(255, 255, 255, 0.12);
+}
+
+
+/* ============================================================
+   03. HEADER AND BRANDING
+   ============================================================ */
+
+html.dark header {
+
+    background: transparent;
+}
+
+html.dark header > img:first-child {
+
+    filter: brightness(0) invert(1);
+
+    opacity: 1;
+}
+
+html.dark header > span {
+
+    background:
+        rgba(255, 255, 255, 0.65);
+}
+
+
+/* Dedicated dark theme JOOD logo */
+
+html.dark header > img:nth-of-type(2) {
+
+    content:
+        url('../assets/jood-logo-dark.webp');
+
+    filter: none;
+
+    opacity: 1;
+}
+
+
+/* ============================================================
+   04. LOCATION BADGE
+   ============================================================ */
+
+html.dark .location {
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(27, 87, 84, 0.85),
+            rgba(15, 65, 63, 0.95)
+        );
+
+    border:
+        1px solid rgba(159, 225, 216, 0.22);
+
+    color: #F5FFFF;
+
+    box-shadow:
+        inset 0 0 2cqw rgba(255, 255, 255, 0.035),
+        0 1cqw 3cqw rgba(0, 0, 0, 0.08);
+
+    font-weight: 600;
+}
+
+html.dark .location svg {
+
+    color: #F5FFFF;
+}
+
+
+/* ============================================================
+   05. DARK THEME HERO IMAGE
+
+   Dedicated artwork with dark teal upper sky.
+   ============================================================ */
+
+html.dark .hero {
+
+    top: 8.5%;
+
+    height: 33.8%;
+
+    background-image:
+        url('../assets/morning-hero-dark.webp');
+
+    background-position: center center;
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    filter: none;
+
+    opacity: 1;
+
+    -webkit-mask-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            #000 12%,
+            #000 98%,
+            transparent 100%
+        );
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            #000 12%,
+            #000 98%,
+            transparent 100%
+        );
+}
+
+
+/* ============================================================
+   06. PREMIUM HERO WAVES
+   ============================================================ */
+
+html.dark .hero-waves {
+
+    content:
+        url('../assets/morning-hero-waves-dark.svg');
+
+    position: absolute;
+
+    top: 33.6%;
+
+    left: 0;
+
+    right: 0;
+
+    width: 100%;
+
+    height: 9.2%;
+
+    object-fit: fill;
+
+    z-index: 2;
+
+    opacity: 1;
+
+    filter: none;
+
+    transform: none;
+
+    -webkit-mask-image: none;
+
+    mask-image: none;
+}
+
+
+/* ============================================================
+   07. WELCOME SECTION
+   ============================================================ */
+
+html.dark .welcome {
+
+    top: 41.3%;
+
+    color: #F7FAFA;
+
+    text-shadow: none;
+}
+
+html.dark .welcome-greeting {
+
+    color: #F7FAFA;
+
+    font-weight: 600;
+
+    font-size: 4.1cqw;
+
+    line-height: 1.2;
+}
+
+
+/* ============================================================
+   08. MAIN JOOD MORNING HEADING
+   ============================================================ */
+
+html.dark .welcome h1 {
+
+    color: #F8FAFA;
+
+    font-size: 9.6cqw;
+
+    font-weight: 800;
+
+    letter-spacing: -0.35cqw;
+
+    line-height: 1.05;
+
+    margin-top: 1.8cqw;
+
+    margin-bottom: 0.9cqw;
+}
+
+html.dark .welcome h1 em {
+
+    color: #FF7100;
+
+    font-style: normal;
+
+    text-shadow: none;
+}
+
+
+/* ============================================================
+   09. WELCOME DESCRIPTION
+   ============================================================ */
+
+html.dark .welcome p {
+
+    color: #A9C2C3;
+
+    font-size: 4cqw;
+
+    font-weight: 400;
+
+    line-height: 1.17;
+}
+
+
+/* ============================================================
+   10. JOOD PROGRESS INDICATOR
+   ============================================================ */
+
+html.dark .progress {
+
+    width: 33.5%;
+
+    height: 1.15cqw;
+
+    margin-top: 3.2cqw;
+
+    border-radius: 10cqw;
+
+    background: #A5B7BA;
+
+    overflow: hidden;
+}
+
+html.dark .progress i {
+
+    width: 60%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #C800B0 0%,
+            #C800B0 36%,
+            #F04C8D 38%,
+            #F04C8D 62%,
+            #FFA116 65%,
+            #FFA116 100%
+        );
+
+    border-radius: inherit;
+}
+
+
+/* ============================================================
+   11. FEATURED OFFER CAROUSEL
+   ============================================================ */
+
+html.dark .offers {
+
+    top: 56.4%;
+
+    height: 18%;
+}
+
+html.dark .cards {
+
+    direction: ltr;
+}
+
+html.dark .card {
+
+    border:
+        1.5px solid rgba(210, 232, 228, 0.65);
+
+    border-radius: 5cqw;
+
+    box-shadow:
+        0 1cqw 3cqw rgba(0, 0, 0, 0.28);
+
+    background: #063332;
+}
+
+html.dark .card img {
+
+    filter: none;
+
+    opacity: 1;
+}
+
+html.dark .coffee {
+
+    width: 74%;
+}
+
+html.dark .nike {
+
+    width: 24%;
+}
+
+html.dark .extra {
+
+    background:
+        linear-gradient(
+            145deg,
+            #12544D,
+            #00302E
+        );
+
+    color: #FFFFFF;
+}
+
+
+/* ============================================================
+   12. CAROUSEL PAGINATION
+   ============================================================ */
+
+html.dark .dots {
+
+    top: 75.4%;
+
+    direction: ltr;
+
+    gap: 1.7cqw;
+}
+
+html.dark .dots button {
+
+    width: 1.9cqw;
+
+    height: 1.9cqw;
+
+    background: #6E8B8D;
+
+    opacity: 1;
+}
+
+html.dark .dots button.active {
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 0 1cqw rgba(255, 255, 255, 0.15);
+}
+
+
+/* ============================================================
+   13. CATEGORY NAVIGATION
+   ============================================================ */
+
+html.dark .categories {
+
+    top: 78.2%;
+
+    left: 7.2%;
+
+    right: 7.2%;
+
+    direction: ltr;
+
+    gap: 3cqw;
+}
+
+html.dark .categories a {
+
+    color: #F7FAFA;
+
+    font-weight: 600;
+
+    font-size: 2.45cqw;
+
+    text-shadow:
+        0 0.4cqw 0.7cqw rgba(0, 0, 0, 0.20);
+}
+
+html.dark .categories a span {
+
+    height: 9cqw;
+
+    border-radius: 3.5cqw;
+
+    background:
+        linear-gradient(
+            145deg,
+            #164A47,
+            #103D3C
+        );
+
+    border:
+        1px solid rgba(133, 209, 198, 0.16);
+
+    color: #F5FFFF;
+
+    box-shadow:
+        inset 0 0 2cqw rgba(255, 255, 255, 0.025);
+
+    margin-bottom: 1.4cqw;
+}
+
+html.dark .categories svg {
+
+    width: 5.6cqw;
+
+    height: 5.6cqw;
+
+    stroke: #F5FFFF;
+
+    stroke-width: 1.65;
+
+    fill: none;
+}
+
+
+/* ============================================================
+   14. PREMIUM CONTINUE BUTTON
+   ============================================================ */
+
+html.dark .continue {
+
+    top: 88.5%;
+
+    left: 6%;
+
+    right: 6%;
+
+    height: 5.3%;
+
+    direction: ltr;
+
+    background:
+        linear-gradient(
+            180deg,
+            #079A80 0%,
+            #04745F 35%,
+            #005445 75%,
+            #004C41 100%
+        );
+
+    color: #FFFFFF;
+
+    border:
+        1.5px solid rgba(157, 232, 220, 0.65);
+
+    border-radius: 12cqw;
+
+    font-size: 4.4cqw;
+
+    font-weight: 700;
+
+    box-shadow:
+        inset 0 0.5cqw 1.3cqw
+        rgba(255, 255, 255, 0.13),
+        0 1.5cqw 4cqw
+        rgba(0, 0, 0, 0.20);
+}
+
+html.dark .continue .arrow {
+
+    color: #FFFFFF;
+
+    transform: none;
+}
+
+html.dark .continue:hover {
+
+    background:
+        linear-gradient(
+            180deg,
+            #0EAA90,
+            #00594A
+        );
+}
+
+html.dark .continue:active {
+
+    transform: scale(0.985);
+}
+
+
+/* ============================================================
+   15. PREMIUM BOTTOM DECORATIVE WAVES
+   ============================================================ */
+
+html.dark .bottom-waves {
+
+    content:
+        url('../assets/morning-bottom-waves-dark.svg');
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    width: 100%;
+
+    height: 7.2%;
+
+    object-fit: fill;
+
+    opacity: 1;
+
+    filter: none;
+
+    transform: none;
+
+    z-index: 0;
+}
+
+html.dark .bottom {
+
+    opacity: 0;
+}
+
+
+/* ============================================================
+   16. ARABIC DARK THEME
+   ============================================================ */
+
+html.dark[lang="ar"] .welcome {
+
+    direction: rtl;
+
+    text-align: right;
+
+    top: 41.5%;
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+}
+
+html.dark[lang="ar"] .welcome-greeting {
+
+    font-size: 4.8cqw;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+
+    color: #F7FAFA;
+}
+
+html.dark[lang="ar"] .welcome h1 {
+
+    font-size: 10.8cqw;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: 0;
+
+    margin: 0.5cqw 0 1.2cqw;
+
+    color: #F7FAFA;
+}
+
+html.dark[lang="ar"] .welcome h1 em {
+
+    color: #FF7100;
+}
+
+html.dark[lang="ar"] .welcome p {
+
+    font-size: 3.9cqw;
+
+    font-weight: 500;
+
+    line-height: 1.25;
+
+    color: #A9C2C3;
+}
+
+html.dark[lang="ar"] .progress {
+
+    width: 35%;
+
+    height: 1.3cqw;
+
+    margin-top: 2.5cqw;
+
+    margin-left: auto;
+
+    margin-right: 0;
+
+    direction: ltr;
+}
+
+html.dark[lang="ar"] .offers {
+
+    top: 57%;
+}
+
+html.dark[lang="ar"] .dots {
+
+    top: 75.8%;
+}
+
+html.dark[lang="ar"] .categories a {
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+
+    font-size: 2.8cqw;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+html.dark[lang="ar"] .continue {
+
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+
+    font-size: 4.8cqw;
+
+    font-weight: 700;
+}
+
+
+/* ============================================================
+   END OF PREMIUM DARK THEME - R05
+   ============================================================ */
+   
+/* ============================================================
+   END OF JOOD MORNING SCREEN - R06
+   ============================================================ */
+
+/* R06 - permanent Arabic typography; English rules remain unchanged. */
+html[lang="ar"] .morning,
+html[lang="ar"] .location,
+html[lang="ar"] .welcome,
+html[lang="ar"] .welcome h1,
+html[lang="ar"] .welcome p,
+html[lang="ar"] .categories a,
+html[lang="ar"] .continue,
+html[lang="ar"] .extra {
+    font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+}
+html[lang="ar"] .status,
+html[lang="ar"] .arrow {
+    font-family: Arial, Helvetica, sans-serif;
+}

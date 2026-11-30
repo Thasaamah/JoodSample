@@ -1,0 +1,1 @@
+const params=new URLSearchParams(location.search);document.documentElement.lang=params.get('lang')==='ar'?'ar':'en';document.documentElement.dir=document.documentElement.lang==='ar'?'rtl':'ltr';document.documentElement.classList.toggle('dark',params.get('theme')==='dark');

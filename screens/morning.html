@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color"
+          content="#FAF6FB">
+
+    <title>JOOD | Morning Welcome</title>
+
+    <link rel="stylesheet"
+          href="../css/morning.css">
+
+    <!-- Local Arabic typography (offline-ready) -->
+    <link rel="stylesheet" href="../css/fonts.css">
+
+    <!-- Initialize language and theme before rendering -->
+
+    <script>
+
+        (function () {
+
+            const params = new URLSearchParams(
+                window.location.search
+            );
+
+            const root = document.documentElement;
+
+            const language = params.get('lang');
+
+            const theme = params.get('theme');
+
+            if (language === 'ar') {
+
+                root.lang = 'ar';
+                root.dir = 'rtl';
+
+            } else {
+
+                root.lang = 'en';
+                root.dir = 'ltr';
+
+            }
+
+            if (theme === 'dark') {
+
+                root.classList.add('dark');
+
+            }
+
+        })();
+
+    </script>
+
+    <!--
+        Arabic-only overrides.
+        Existing English CSS remains unchanged.
+    -->
+
+    <style>
+
+        html[lang="ar"] .morning {
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+        }
+
+        /* Preserve approved visual layout */
+
+        html[lang="ar"] .status,
+        html[lang="ar"] header,
+        html[lang="ar"] .offers,
+        html[lang="ar"] .cards,
+        html[lang="ar"] .dots,
+        html[lang="ar"] .categories,
+        html[lang="ar"] .continue {
+            direction: ltr;
+        }
+
+        html[lang="ar"] .status {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Header and location */
+
+        html[lang="ar"] .location {
+            direction: ltr;
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            font-size: 3.3cqw;
+            font-weight: 700;
+        }
+
+        html[lang="ar"] .location span {
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* Arabic welcome section */
+
+        html[lang="ar"] .welcome {
+            direction: rtl;
+            text-align: right;
+            top: 41.5%;
+            left: 5.8%;
+            right: 6%;
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            letter-spacing: 0;
+        }
+
+        html[lang="ar"] .welcome-greeting {
+            font-size: 4.8cqw;
+            font-weight: 700;
+            line-height: 1.35;
+            color: #00543F;
+        }
+
+        /* Arabic main heading */
+
+        html[lang="ar"] .welcome h1 {
+            direction: rtl;
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            font-size: 10.8cqw;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: 0;
+            margin: 0.5cqw 0 1.2cqw;
+            color: #00483C;
+        }
+
+        html[lang="ar"] .welcome h1 em {
+            display: inline-block;
+            color: #FF8000;
+            margin-inline-start: 0.5cqw;
+        }
+
+        /* Arabic description */
+
+        html[lang="ar"] .welcome p {
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            font-size: 3.9cqw;
+            font-weight: 500;
+            line-height: 1.25;
+            letter-spacing: 0;
+            color: #555957;
+        }
+
+        /* Arabic progress indicator */
+
+        html[lang="ar"] .progress {
+            direction: ltr;
+            margin-top: 2.5cqw;
+            margin-left: auto;
+            margin-right: 0;
+            width: 35%;
+            height: 1.3cqw;
+        }
+
+        html[lang="ar"] .progress i {
+            margin-left: 0;
+            margin-right: auto;
+            transform: none;
+        }
+
+        /* Arabic promotional cards */
+
+        html[lang="ar"] .offers {
+            top: 57%;
+        }
+
+        html[lang="ar"] .coffee {
+            width: 73.2cqw;
+        }
+
+        html[lang="ar"] .nike {
+            width: 23cqw;
+        }
+
+        html[lang="ar"] .extra {
+            direction: rtl;
+        }
+
+        html[lang="ar"] .dots {
+            top: 75.8%;
+        }
+
+        /* Arabic category navigation */
+
+        html[lang="ar"] .categories {
+            top: 78.2%;
+            left: 6.8%;
+            right: 6.8%;
+            gap: 3cqw;
+        }
+
+        html[lang="ar"] .categories a {
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            font-size: 2.8cqw;
+            font-weight: 700;
+            line-height: 1.3;
+            letter-spacing: 0;
+            white-space: normal;
+        }
+
+        html[lang="ar"] .categories a label {
+            display: block;
+            direction: rtl;
+            cursor: pointer;
+        }
+
+        html[lang="ar"] .categories a span {
+            height: 9.6cqw;
+            margin-bottom: 0.9cqw;
+        }
+
+        html[lang="ar"] .categories svg {
+            width: 5.8cqw;
+            height: 5.8cqw;
+        }
+
+        /* Arabic Continue button */
+
+        html[lang="ar"] .continue {
+            direction: ltr;
+            font-family: var(--jood-font-arabic, 'Tajawal', Tahoma, Arial, sans-serif);
+            font-size: 4.8cqw;
+            font-weight: 700;
+            letter-spacing: 0;
+            gap: 3.2cqw;
+        }
+
+        html[lang="ar"] .arrow {
+            transform: none;
+        }
+
+        /* Decorative artwork must not be mirrored */
+
+        html[lang="ar"] .bottom,
+        html[lang="ar"] .bottom-waves,
+        html[lang="ar"] .hero-waves {
+            transform: none;
+        }
+
+        /* Arabic dark mode */
+
+        html.dark[lang="ar"] .welcome-greeting,
+        html.dark[lang="ar"] .welcome h1 {
+            color: #F1F6F4;
+        }
+
+        html.dark[lang="ar"] .welcome h1 em {
+            color: #FF922E;
+        }
+
+        html.dark[lang="ar"] .welcome p {
+            color: #CBD6D3;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         JOOD PRIVILEGE PROGRAM
+         QATAR FOUNDATION - PHASE II
+
+         SCREEN 02 - MORNING WELCOME
+         REVISION: R06
+
+         ENGLISH + ARABIC
+         LIGHT + DARK MODE
+         ===================================================== -->
+
+    <main class="morning">
+
+
+        <!-- =================================================
+             01. MOBILE STATUS BAR
+             ================================================= -->
+
+        <div class="status">
+
+            <b>9:41</b>
+
+            <svg viewBox="0 0 100 24"
+                 aria-hidden="true">
+
+                <!-- Mobile Signal -->
+
+                <g fill="currentColor">
+
+                    <rect x="1" y="15"
+                          width="5" height="7" rx="1.5"/>
+
+                    <rect x="9" y="11"
+                          width="5" height="11" rx="1.5"/>
+
+                    <rect x="17" y="6"
+                          width="5" height="16" rx="1.5"/>
+
+                    <rect x="25" y="1"
+                          width="5" height="21" rx="1.5"/>
+
+                </g>
+
+
+                <!-- Wi-Fi -->
+
+                <g fill="none"
+                   stroke="currentColor"
+                   stroke-width="3"
+                   stroke-linecap="round">
+
+                    <path d="M36 8 Q48 -3 60 8"/>
+
+                    <path d="M40 12 Q48 5 56 12"/>
+
+                    <path d="M44 16 Q48 12 52 16"/>
+
+                </g>
+
+                <circle cx="48"
+                        cy="20"
+                        r="2"
+                        fill="currentColor"/>
+
+
+                <!-- Battery -->
+
+                <rect x="69"
+                      y="4"
+                      width="27"
+                      height="15"
+                      rx="3"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"/>
+
+                <rect x="72"
+                      y="7"
+                      width="21"
+                      height="9"
+                      rx="1"
+                      fill="currentColor"/>
+
+                <path d="M99 9v5"
+                      stroke="currentColor"/>
+
+            </svg>
+
+        </div>
+
+
+        <!-- =================================================
+             02. QATAR FOUNDATION AND JOOD BRANDING
+             ================================================= -->
+
+        <header>
+
+            <!-- Qatar Foundation Logo -->
+
+            <img src="../assets/qf-logo.webp"
+                 alt="Qatar Foundation"
+                 draggable="false">
+
+
+            <!-- Vertical Separator -->
+
+            <span aria-hidden="true"></span>
+
+
+            <!-- JOOD Logo -->
+
+            <img src="../assets/jood-logo.webp"
+                 alt="JOOD Privilege Program"
+                 draggable="false">
+
+
+            <!-- Location and Time -->
+
+            <div class="location">
+
+                <svg viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <path d="
+                        M12 22
+                        S4 13 4 9
+                        a8 8 0 1 1 16 0
+                        c0 4 -8 13 -8 13Z
+                    "/>
+
+                    <circle cx="12"
+                            cy="9"
+                            r="3"/>
+
+                </svg>
+
+                <span data-en="Doha – 08:15"
+                      data-ar="الدوحة – 08:15">
+
+                    Doha – 08:15
+
+                </span>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             03. QATAR FOUNDATION MORNING HERO IMAGE
+             ================================================= -->
+
+        <div class="hero"
+             role="img"
+             aria-label="Qatar Foundation headquarters at sunrise"
+             data-en-label="Qatar Foundation headquarters at sunrise"
+             data-ar-label="المقر الرئيسي لمؤسسة قطر عند شروق الشمس">
+
+        </div>
+
+
+        <!-- =================================================
+             04. HERO DECORATIVE WAVE TRANSITION
+             ================================================= -->
+
+        <img class="hero-waves"
+             src="../assets/morning-hero-waves.svg"
+             alt=""
+             aria-hidden="true"
+             draggable="false">
+
+
+        <!-- =================================================
+             05. WELCOME MESSAGE
+             ================================================= -->
+
+        <section class="welcome"
+                 aria-label="Morning welcome"
+                 data-en-label="Morning welcome"
+                 data-ar-label="الترحيب الصباحي">
+
+
+            <!-- Personalized Greeting -->
+
+            <div class="welcome-greeting"
+                 data-en="Welcome back, Irfan"
+                 data-ar="مرحباً بعودتك، عرفان">
+
+                Welcome back, Irfan
+
+            </div>
+
+
+            <!-- Main Heading -->
+
+            <h1><span data-en="JOOD"
+                      data-ar="صباح">JOOD</span> <em
+                      data-en="Morning"
+                      data-ar="جود">Morning</em></h1>
+
+
+            <!-- Welcome Description -->
+
+            <p>
+
+                <span
+                    data-en="Start the day with exclusive"
+                    data-ar="ابدأ يومك مع مزايا حصرية وعروض مميزة">
+
+                    Start the day with exclusive
+
+                </span>
+
+                <br>
+
+                <span
+                    data-en="JOOD privileges."
+                    data-ar="من شركاء مؤسسة قطر.">
+
+                    JOOD privileges.
+
+                </span>
+
+            </p>
+
+
+            <!-- JOOD Brand Progress Indicator -->
+
+            <div class="progress"
+                 aria-hidden="true">
+
+                <i></i>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             06. FEATURED OFFER CAROUSEL
+             ================================================= -->
+
+        <section class="offers"
+                 aria-label="Featured offers"
+                 data-en-label="Featured offers"
+                 data-ar-label="العروض المميزة">
+
+            <div class="cards"
+                 id="offerCarousel"
+                 dir="ltr">
+
+
+                <!-- =========================================
+                     OFFER 01 - CARIBOU COFFEE
+                     ========================================= -->
+
+                <a class="card coffee"
+                   href="offer-details.html"
+                   aria-label="Caribou Coffee, 20% off, redeem now"
+                   data-en-label="Caribou Coffee, 20% off, redeem now"
+                   data-ar-label="كاريبو كوفي، خصم 20%، استفد من العرض">
+
+                    <img id="caribouOfferImage"
+
+                         src="../assets/morning-caribou.webp"
+
+                         data-src-en="../assets/morning-caribou.webp"
+
+                         data-src-ar="../assets/morning-caribou-ar.webp"
+
+                         alt="Caribou Coffee: 20% off all beverages and food items"
+
+                         data-alt-en="Caribou Coffee: 20% off all beverages and food items"
+
+                         data-alt-ar="كاريبو كوفي: خصم 20% على جميع المشروبات والمأكولات"
+
+                         draggable="false">
+
+                </a>
+
+
+                <!-- =========================================
+                     OFFER 02 - NIKE
+                     ========================================= -->
+
+                <a class="card nike"
+                   href="offer-details.html"
+                   aria-label="Nike, 20% off selected items"
+                   data-en-label="Nike, 20% off selected items"
+                   data-ar-label="نايكي، خصم 20% على مجموعة مختارة">
+
+                    <img id="nikeOfferImage"
+
+                         src="../assets/morning-nike.webp"
+
+                         data-src-en="../assets/morning-nike.webp"
+
+                         data-src-ar="../assets/morning-nike-ar.webp"
+
+                         alt="Nike: 20% off selected items"
+
+                         data-alt-en="Nike: 20% off selected items"
+
+                         data-alt-ar="نايكي: خصم 20% على مجموعة مختارة"
+
+                         draggable="false">
+
+                </a>
+
+
+                <!-- =========================================
+                     OFFER 03 - EXPLORE MORE
+                     ========================================= -->
+
+                <a class="card extra"
+                   href="home.html">
+
+                    <span data-en="Discover more JOOD offers →"
+                          data-ar="اكتشف المزيد من عروض جود">
+
+                        Discover more JOOD offers →
+
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             07. CAROUSEL PAGINATION
+             ================================================= -->
+
+        <div class="dots"
+             dir="ltr"
+             aria-label="Offer navigation"
+             data-en-label="Offer navigation"
+             data-ar-label="التنقل بين العروض">
+
+            <button type="button"
+                    class="active"
+                    aria-label="Offer 1"
+                    aria-current="true"
+                    data-slide="0">
+            </button>
+
+            <button type="button"
+                    aria-label="Offer 2"
+                    aria-current="false"
+                    data-slide="1">
+            </button>
+
+            <button type="button"
+                    aria-label="Offer 3"
+                    aria-current="false"
+                    data-slide="2">
+            </button>
+
+        </div>
+
+
+        <!-- =================================================
+             08. OFFER CATEGORY NAVIGATION
+
+             Approved order in both languages:
+
+             All Offers | Dining | Shopping | Wellness | Travel
+             ================================================= -->
+
+        <nav class="categories"
+             dir="ltr"
+             aria-label="Offer categories"
+             data-en-label="Offer categories"
+             data-ar-label="فئات العروض">
+
+
+            <!-- ALL OFFERS -->
+
+            <a href="home.html?category=0">
+
+                <span>
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="
+                            M20 3
+                            H13
+                            L3 13
+                            a1.5 1.5 0 0 0 0 2
+                            l6 6
+                            a1.5 1.5 0 0 0 2 0
+                            L21 11
+                            V4
+                            a1 1 0 0 0 -1 -1Z
+                        "/>
+
+                        <circle cx="17.5"
+                                cy="6.5"
+                                r="1.3"/>
+
+                    </svg>
+
+                </span>
+
+                <label data-en="All Offers"
+                       data-ar="جميع العروض">
+
+                    All Offers
+
+                </label>
+
+            </a>
+
+
+            <!-- DINING -->
+
+            <a href="home.html?category=1">
+
+                <span>
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="M4 2v7"/>
+
+                        <path d="M7 2v7"/>
+
+                        <path d="M10 2v7"/>
+
+                        <path d="
+                            M4 7v2
+                            a3 3 0 0 0 6 0
+                            V7
+                        "/>
+
+                        <path d="M7 12v10"/>
+
+                        <path d="
+                            M19 2
+                            c-3 0 -5 4 -5 8
+                            v3h5
+                        "/>
+
+                        <path d="M19 2v20"/>
+
+                    </svg>
+
+                </span>
+
+                <label data-en="Dining"
+                       data-ar="المطاعم والمقاهي">
+
+                    Dining
+
+                </label>
+
+            </a>
+
+
+            <!-- SHOPPING -->
+
+            <a href="home.html?category=2">
+
+                <span>
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="
+                            M5 7
+                            H19
+                            L21 22
+                            H3Z
+                        "/>
+
+                        <path d="
+                            M8 10
+                            V6
+                            a4 4 0 0 1 8 0
+                            v4
+                        "/>
+
+                    </svg>
+
+                </span>
+
+                <label data-en="Shopping"
+                       data-ar="التسوق">
+
+                    Shopping
+
+                </label>
+
+            </a>
+
+
+            <!-- WELLNESS -->
+
+            <a href="home.html?category=3">
+
+                <span>
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="
+                            M12 21
+                            L3.5 12.5
+                            C-2 7 5 0 12 6
+                            C19 0 26 7 20.5 12.5
+                            Z
+                        "/>
+
+                        <path d="
+                            M1 12
+                            H7
+                            L9 8
+                            L12 16
+                            L15 11
+                            H23
+                        "/>
+
+                    </svg>
+
+                </span>
+
+                <label data-en="Wellness"
+                       data-ar="الصحة والعافية">
+
+                    Wellness
+
+                </label>
+
+            </a>
+
+
+            <!-- TRAVEL -->
+
+            <a href="home.html?category=4">
+
+                <span>
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="
+                            M2 10
+                            L10 12
+                            L18 3
+                            Q22 0 22 4
+                            L14 14
+                            L15 22
+                            L12 21
+                            L9 15
+                            L4 18
+                            L2 16
+                            L6 12
+                            Z
+                        "/>
+
+                    </svg>
+
+                </span>
+
+                <label data-en="Travel"
+                       data-ar="السفر">
+
+                    Travel
+
+                </label>
+
+            </a>
+
+        </nav>
+
+
+        <!-- =================================================
+             09. CONTINUE BUTTON
+             ================================================= -->
+
+        <a class="continue"
+           href="home.html"
+           dir="ltr">
+
+            <span data-en="Continue"
+                  data-ar="متابعة">
+
+                Continue
+
+            </span>
+
+            <span class="arrow"
+                  aria-hidden="true">
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M3 12h17"/>
+
+                    <path d="M12 4l8 8-8 8"/>
+
+                </svg>
+
+            </span>
+
+        </a>
+
+
+        <!-- =================================================
+             10. BOTTOM DECORATIVE WAVES
+             ================================================= -->
+
+        <img class="bottom-waves"
+             src="../assets/morning-bottom-waves.svg"
+             alt=""
+             aria-hidden="true"
+             draggable="false">
+
+
+    </main>
+
+
+    <!-- =====================================================
+         11. SHARED APPLICATION SCRIPT
+         ===================================================== -->
+
+    <script src="../js/screen.js"></script>
+
+
+    <!-- =====================================================
+         12. MORNING SCREEN CONTROLLER
+         ===================================================== -->
+
+    <script>
+
+        (function () {
+
+            'use strict';
+
+
+            /* =============================================
+               APPLICATION CONFIGURATION
+               ============================================= */
+
+            const params = new URLSearchParams(
+                window.location.search
+            );
+
+            const root = document.documentElement;
+
+            const requestedLanguage = params.get('lang');
+
+            const requestedTheme = params.get('theme');
+
+
+            /* =============================================
+               LANGUAGE CONFIGURATION
+               ============================================= */
+
+            const rtl = requestedLanguage
+                ? requestedLanguage === 'ar'
+                : root.lang === 'ar';
+
+            const language = rtl ? 'ar' : 'en';
+
+            root.lang = language;
+
+            root.dir = rtl ? 'rtl' : 'ltr';
+
+
+            /* =============================================
+               THEME CONFIGURATION
+               ============================================= */
+
+            if (requestedTheme === 'dark') {
+
+                root.classList.add('dark');
+
+            } else if (requestedTheme === 'light') {
+
+                root.classList.remove('dark');
+
+            }
+
+            const theme = root.classList.contains('dark')
+                ? 'dark'
+                : 'light';
+
+
+            /* =============================================
+               APPLY TEXT TRANSLATIONS
+               ============================================= */
+
+            document.querySelectorAll('[data-en][data-ar]')
+                .forEach(function (element) {
+
+                    element.textContent = rtl
+                        ? element.dataset.ar
+                        : element.dataset.en;
+
+                });
+
+
+            /* =============================================
+               APPROVED ARABIC CATEGORY LINE BREAKS
+               ============================================= */
+
+            if (rtl) {
+
+                const categoryLabels =
+                    document.querySelectorAll(
+                        '.categories a label'
+                    );
+
+                const arabicLabels = [
+
+                    ['جميع', 'العروض'],
+
+                    ['المطاعم', 'والمقاهي'],
+
+                    ['التسوق'],
+
+                    ['الصحة', 'والعافية'],
+
+                    ['السفر']
+
+                ];
+
+                categoryLabels.forEach(
+                    function (label, index) {
+
+                        const lines = arabicLabels[index];
+
+                        if (!lines) {
+                            return;
+                        }
+
+                        label.replaceChildren();
+
+                        lines.forEach(function (line, lineIndex) {
+
+                            if (lineIndex > 0) {
+
+                                label.appendChild(
+                                    document.createElement('br')
+                                );
+
+                            }
+
+                            label.appendChild(
+                                document.createTextNode(line)
+                            );
+
+                        });
+
+                    }
+                );
+
+            }
+
+
+            /* =============================================
+               LANGUAGE-BASED PROMOTIONAL IMAGE SWITCHING
+
+               English:
+               morning-caribou.webp
+               morning-nike.webp
+
+               Arabic:
+               morning-caribou-ar.webp
+               morning-nike-ar.webp
+               ============================================= */
+
+            document.querySelectorAll(
+                'img[data-src-en][data-src-ar]'
+            ).forEach(function (image) {
+
+                const englishSource =
+                    image.dataset.srcEn;
+
+                const arabicSource =
+                    image.dataset.srcAr;
+
+                const englishAlt =
+                    image.dataset.altEn || '';
+
+                const arabicAlt =
+                    image.dataset.altAr || '';
+
+
+                /* Fallback if Arabic image is unavailable */
+
+                image.addEventListener(
+                    'error',
+
+                    function () {
+
+                        const fallback = new URL(
+                            englishSource,
+                            window.location.href
+                        ).href;
+
+                        if (image.src !== fallback) {
+
+                            console.warn(
+                                'Arabic offer image unavailable:',
+                                image.src
+                            );
+
+                            image.alt = englishAlt;
+
+                            image.src = englishSource;
+
+                        }
+
+                    },
+
+                    { once: true }
+
+                );
+
+
+                /* Select language-specific image */
+
+                image.alt = rtl
+                    ? arabicAlt
+                    : englishAlt;
+
+                image.src = rtl
+                    ? arabicSource
+                    : englishSource;
+
+            });
+
+
+            /* =============================================
+               TRANSLATE ACCESSIBILITY LABELS
+               ============================================= */
+
+            document.querySelectorAll(
+                '[data-en-label][data-ar-label]'
+            ).forEach(function (element) {
+
+                element.setAttribute(
+
+                    'aria-label',
+
+                    rtl
+                        ? element.dataset.arLabel
+                        : element.dataset.enLabel
+
+                );
+
+            });
+
+
+            /* =============================================
+               PAGE TITLE
+               ============================================= */
+
+            document.title = rtl
+
+                ? 'جود | صباح جود'
+
+                : 'JOOD | Morning Welcome';
+
+
+            /* =============================================
+               PRESERVE LANGUAGE AND THEME
+               ACROSS PAGE NAVIGATION
+               ============================================= */
+
+            document.querySelectorAll('a[href]')
+                .forEach(function (anchor) {
+
+                    const url = new URL(
+
+                        anchor.getAttribute('href'),
+
+                        window.location.href
+
+                    );
+
+                    if (url.origin !== window.location.origin) {
+                        return;
+                    }
+
+                    url.searchParams.set(
+                        'lang',
+                        language
+                    );
+
+                    url.searchParams.set(
+                        'theme',
+                        theme
+                    );
+
+                    anchor.href = url.href;
+
+                });
+
+
+            /* =============================================
+               OFFER CAROUSEL CONFIGURATION
+               ============================================= */
+
+            const carousel = document.getElementById(
+                'offerCarousel'
+            );
+
+            const cards = Array.from(
+                carousel.querySelectorAll('.card')
+            );
+
+            const dots = Array.from(
+                document.querySelectorAll('.dots button')
+            );
+
+
+            /*
+               IMPORTANT:
+
+               The approved Arabic design retains
+               the left-to-right carousel layout.
+
+               Therefore, carousel direction must not
+               depend on the document language.
+            */
+
+            carousel.dir = 'ltr';
+
+            let activeIndex = 0;
+
+            let scrollTimer;
+
+            let navigationTimer;
+
+            let isNavigating = false;
+
+
+            /* =============================================
+               REDUCED MOTION PREFERENCE
+               ============================================= */
+
+            const reducedMotion = window.matchMedia(
+
+                '(prefers-reduced-motion: reduce)'
+
+            ).matches;
+
+
+            /* =============================================
+               UPDATE ACTIVE PAGINATION DOT
+               ============================================= */
+
+            function setActiveDot(index) {
+
+                activeIndex = index;
+
+                dots.forEach(function (dot, dotIndex) {
+
+                    const isActive = dotIndex === index;
+
+                    dot.classList.toggle(
+
+                        'active',
+
+                        isActive
+
+                    );
+
+                    dot.setAttribute(
+
+                        'aria-current',
+
+                        isActive ? 'true' : 'false'
+
+                    );
+
+                });
+
+            }
+
+
+            /* =============================================
+               NAVIGATE TO SELECTED OFFER
+               ============================================= */
+
+            function goToOffer(index) {
+
+                if (!cards[index]) {
+                    return;
+                }
+
+                clearTimeout(navigationTimer);
+
+                isNavigating = true;
+
+                setActiveDot(index);
+
+
+                /* Preserve left-to-right carousel behavior */
+
+                cards[index].scrollIntoView({
+
+                    behavior: reducedMotion
+                        ? 'auto'
+                        : 'smooth',
+
+                    block: 'nearest',
+
+                    inline: 'start'
+
+                });
+
+                navigationTimer = setTimeout(function () {
+
+                    isNavigating = false;
+
+                }, reducedMotion ? 50 : 700);
+
+            }
+
+
+            /* =============================================
+               PAGINATION BUTTON EVENTS
+               ============================================= */
+
+            dots.forEach(function (dot, index) {
+
+                dot.setAttribute(
+
+                    'aria-label',
+
+                    rtl
+
+                        ? 'العرض ' + (index + 1)
+
+                        : 'Offer ' + (index + 1)
+
+                );
+
+                dot.addEventListener(
+
+                    'click',
+
+                    function () {
+
+                        goToOffer(index);
+
+                    }
+
+                );
+
+            });
+
+
+            /* =============================================
+               UPDATE PAGINATION AFTER MANUAL SWIPING
+               ============================================= */
+
+            function updateActiveOffer() {
+
+                if (isNavigating) {
+                    return;
+                }
+
+                const carouselRect =
+                    carousel.getBoundingClientRect();
+
+                const carouselStyle =
+                    window.getComputedStyle(carousel);
+
+                const startPadding = parseFloat(
+
+                    carouselStyle.paddingInlineStart
+
+                ) || 0;
+
+
+                /*
+                   Always calculate from the left edge,
+                   including Arabic mode.
+                */
+
+                const scrollEdge =
+
+                    carouselRect.left + startPadding;
+
+
+                let closestIndex = 0;
+
+                let closestDistance = Infinity;
+
+
+                cards.forEach(function (card, index) {
+
+                    const cardRect =
+                        card.getBoundingClientRect();
+
+                    const cardEdge = cardRect.left;
+
+                    const distance = Math.abs(
+
+                        cardEdge - scrollEdge
+
+                    );
+
+                    if (distance < closestDistance) {
+
+                        closestDistance = distance;
+
+                        closestIndex = index;
+
+                    }
+
+                });
+
+
+                const maximumScroll =
+
+                    carousel.scrollWidth -
+
+                    carousel.clientWidth;
+
+
+                if (
+
+                    maximumScroll > 1 &&
+
+                    carousel.scrollLeft >=
+
+                    maximumScroll - 2
+
+                ) {
+
+                    closestIndex = cards.length - 1;
+
+                }
+
+                setActiveDot(closestIndex);
+
+            }
+
+
+            /* =============================================
+               CAROUSEL SCROLL LISTENER
+               ============================================= */
+
+            carousel.addEventListener(
+
+                'scroll',
+
+                function () {
+
+                    clearTimeout(scrollTimer);
+
+                    scrollTimer = setTimeout(
+
+                        updateActiveOffer,
+
+                        100
+
+                    );
+
+                },
+
+                { passive: true }
+
+            );
+
+
+            /* =============================================
+               KEYBOARD CAROUSEL NAVIGATION
+
+               Same direction for English and Arabic.
+               ============================================= */
+
+            carousel.addEventListener(
+
+                'keydown',
+
+                function (event) {
+
+                    let nextIndex = activeIndex;
+
+                    if (event.key === 'ArrowRight') {
+
+                        nextIndex += 1;
+
+                    } else if (event.key === 'ArrowLeft') {
+
+                        nextIndex -= 1;
+
+                    } else {
+
+                        return;
+
+                    }
+
+                    event.preventDefault();
+
+                    nextIndex = Math.max(
+
+                        0,
+
+                        Math.min(
+
+                            cards.length - 1,
+
+                            nextIndex
+
+                        )
+
+                    );
+
+                    goToOffer(nextIndex);
+
+                }
+
+            );
+
+
+            /* =============================================
+               INITIALIZE MORNING SCREEN
+               ============================================= */
+
+            carousel.scrollLeft = 0;
+
+            setActiveDot(0);
+
+
+            /* =============================================
+               DEBUG INFORMATION
+               ============================================= */
+
+            console.info(
+
+                'JOOD Morning Screen R06 initialized',
+
+                {
+
+                    language: language,
+
+                    theme: theme,
+
+                    documentDirection: root.dir,
+
+                    carouselDirection: carousel.dir,
+
+                    offers: cards.length,
+
+                    arabicAssets: rtl
+
+                }
+
+            );
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

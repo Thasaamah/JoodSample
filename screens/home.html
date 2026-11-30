@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1">
+
+    <title>JOOD Home</title>
+
+    <!-- Global typography -->
+    <link rel="stylesheet" href="../css/fonts.css">
+
+    <!-- Home Dashboard -->
+    <link rel="stylesheet" href="../css/home.css">
+
+    <!-- Language and theme configuration -->
+    <script src="../js/screen.js"></script>
+</head>
+
+<body>
+
+    <main class="home">
+
+        <!-- =========================================
+             HERO BACKGROUND
+        ========================================== -->
+
+        <div class="hero" aria-hidden="true"></div>
+
+        <div class="hero-waves" aria-hidden="true"></div>
+
+
+        <!-- =========================================
+             MOBILE STATUS BAR
+        ========================================== -->
+
+        <div class="status">
+
+            <b>9:41</b>
+
+            <svg class="status-icons"
+                 viewBox="0 0 110 26"
+                 aria-hidden="true">
+
+                <!-- Mobile signal -->
+
+                <g fill="currentColor">
+                    <rect x="2" y="17"
+                          width="5" height="7" rx="2"/>
+
+                    <rect x="10" y="12"
+                          width="5" height="12" rx="2"/>
+
+                    <rect x="18" y="7"
+                          width="5" height="17" rx="2"/>
+
+                    <rect x="26" y="2"
+                          width="5" height="22" rx="2"/>
+                </g>
+
+                <!-- Wi-Fi -->
+
+                <g fill="none"
+                   stroke="currentColor"
+                   stroke-width="3.5"
+                   stroke-linecap="round">
+
+                    <path d="M40 8 Q53 -3 66 8"/>
+                    <path d="M44 13 Q53 5 62 13"/>
+                    <path d="M48 18 Q53 13 58 18"/>
+
+                </g>
+
+                <circle cx="53" cy="23"
+                        r="2.3"
+                        fill="currentColor"/>
+
+                <!-- Battery -->
+
+                <rect x="76" y="4"
+                      width="29" height="18"
+                      rx="4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"/>
+
+                <rect x="79" y="7"
+                      width="23" height="12"
+                      rx="2"
+                      fill="currentColor"/>
+
+                <rect x="107" y="9"
+                      width="2" height="8"
+                      rx="1"
+                      fill="currentColor"/>
+
+            </svg>
+
+        </div>
+
+
+        <!-- =========================================
+             HEADER
+        ========================================== -->
+
+        <header class="home-header">
+
+            <img class="qf"
+                 src="../assets/qf-logo.webp"
+                 alt="Qatar Foundation">
+
+            <i class="logo-divider"
+               aria-hidden="true"></i>
+
+            <img class="jood"
+                 src="../assets/jood-logo.webp"
+                 alt="JOOD Privilege Program">
+
+            <button type="button"
+                    class="bell"
+                    data-action="Alerts"
+                    aria-label="Alerts">
+
+                <span class="bell-icon"></span>
+
+            </button>
+
+            <button type="button"
+                    class="avatar"
+                    data-action="Profile"
+                    aria-label="Profile">
+            </button>
+
+        </header>
+
+
+        <!-- =========================================
+             WELCOME MESSAGE
+        ========================================== -->
+
+        <section class="greeting">
+
+            <small class="welcome-label">
+                WELCOME BACK
+            </small>
+
+            <h1 data-en="Hello, Irfan"
+                data-ar="مرحباً بعودتك، عرفان">
+                Hello, Irfan
+            </h1>
+
+            <p class="welcome-description"></p>
+
+            <i class="greeting-underline"
+               aria-hidden="true"></i>
+
+        </section>
+
+
+        <!-- =========================================
+             FLOATING SEARCH BAR
+        ========================================== -->
+
+        <form class="search"
+              role="search">
+
+            <span class="search-icon"
+                  data-icon="search"
+                  aria-hidden="true">
+            </span>
+
+            <input type="search"
+                   autocomplete="off"
+                   aria-label="Search offers"
+                   placeholder="Search offers, brands, places...">
+
+            <button type="button"
+                    class="scan-button"
+                    data-action="Scan"
+                    data-icon="scan"
+                    aria-label="Scan QR code">
+            </button>
+
+        </form>
+
+
+        <!-- =========================================
+             DIGITAL JOOD CARD
+        ========================================== -->
+
+        <a class="digital"
+           href="my-jood.html"
+           aria-label="View digital JOOD card">
+        </a>
+
+
+        <!-- =========================================
+             QUICK ACCESS
+        ========================================== -->
+
+        <nav class="quick"
+             aria-label="Quick access">
+        </nav>
+
+
+        <!-- =========================================
+             CATEGORIES
+        ========================================== -->
+
+        <section class="categories">
+
+            <div class="section-head">
+
+                <h2 data-en="Categories"
+                    data-ar="الفئات">
+                    Categories
+                </h2>
+
+                <button type="button"
+                        class="see-all"
+                        data-action="Categories">
+
+                    <span data-en="See all"
+                          data-ar="عرض الكل">
+                        See all
+                    </span>
+
+                    <span class="chevron"
+                          data-icon="chevron">
+                    </span>
+
+                </button>
+
+            </div>
+
+            <div class="tiles"></div>
+
+        </section>
+
+
+        <!-- =========================================
+             FEATURED OFFERS
+        ========================================== -->
+
+        <section class="featured">
+
+            <div class="section-head">
+
+                <h2 data-en="Featured Offers"
+                    data-ar="العروض المميزة">
+                    Featured Offers
+                </h2>
+
+                <button type="button"
+                        class="see-all"
+                        data-action="Offers">
+
+                    <span data-en="See all"
+                          data-ar="عرض الكل">
+                        See all
+                    </span>
+
+                    <span class="chevron"
+                          data-icon="chevron">
+                    </span>
+
+                </button>
+
+            </div>
+
+            <div class="offers">
+
+                <a class="coffee"
+                   href="offer-details.html"
+                   aria-label="Caribou Coffee offer">
+                </a>
+
+                <a class="nike"
+                   href="offer-details.html"
+                   aria-label="Nike offer">
+                </a>
+
+                <button type="button"
+                        class="more"
+                        data-action="Offers"
+                        data-en="More offers"
+                        data-ar="المزيد من العروض">
+                    More offers
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CAROUSEL PAGINATION
+        ========================================== -->
+
+        <div class="dots">
+
+            <button type="button"
+                    class="active"
+                    aria-label="Offer 1">
+            </button>
+
+            <button type="button"
+                    aria-label="Offer 2">
+            </button>
+
+            <button type="button"
+                    aria-label="Offer 3">
+            </button>
+
+        </div>
+
+
+        <!-- =========================================
+             DECORATIVE BOTTOM WAVES
+        ========================================== -->
+
+        <div class="waves bottom-waves"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- =========================================
+             BOTTOM NAVIGATION
+        ========================================== -->
+
+        <nav class="bottom"
+             aria-label="Main navigation">
+        </nav>
+
+
+        <!-- =========================================
+             MOBILE HOME INDICATOR
+        ========================================== -->
+
+        <div class="indicator"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- =========================================
+             DEMO DIALOG
+        ========================================== -->
+
+        <dialog>
+
+            <p></p>
+
+            <button type="button"
+                    data-en="OK"
+                    data-ar="موافق">
+                OK
+            </button>
+
+        </dialog>
+
+    </main>
+
+
+    <script>
+
+        /* =============================================
+           JOOD HOME DASHBOARD
+           R02 - PIXEL MATCH UPDATE
+        ============================================== */
+
+
+        /* =============================================
+           LANGUAGE AND THEME
+        ============================================== */
+
+        const ar =
+            document.documentElement.lang === 'ar';
+
+        const dark =
+            document.documentElement.classList.contains('dark');
+
+        const language = ar ? 'ar' : 'en';
+
+        const theme = dark ? 'dark' : 'light';
+
+        const key = language + '-' + theme;
+
+
+        /* =============================================
+           ASSET CONFIGURATION
+        ============================================== */
+
+        const asset = name =>
+            `../assets/home-${name}-${key}.webp`;
+
+
+        /* =============================================
+           SVG ICON LIBRARY
+        ============================================== */
+
+        const paths = {
+
+            pin:
+                'M12 22S4 13 4 9a8 8 0 1 1 16 0c0 4-8 13-8 13Z ' +
+                'M12 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6',
+
+            gift:
+                'M3 8h18v5H3Z ' +
+                'M5 13v9h14v-9 ' +
+                'M12 8v14 ' +
+                'M12 8C1 8 5-2 12 8 ' +
+                'M12 8C23 8 19-2 12 8',
+
+            family:
+                'M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8 ' +
+                'M1 22v-3a7 7 0 0 1 14 0v3 ' +
+                'M16 5a4 4 0 0 1 0 8 ' +
+                'M17 15q6 1 6 7',
+
+            game:
+                'M7 5h10q4 0 6 12 0 5-5 2l-3-3H9l-3 3' +
+                'q-5 3-5-2Q3 5 7 5 ' +
+                'M5 11h6 M8 8v6 ' +
+                'M17 9h.1 M19 12h.1',
+
+            wifi:
+                'M2 7q10-9 20 0 ' +
+                'M5 11q7-6 14 0 ' +
+                'M8 15q4-4 8 0 ' +
+                'M12 18v3',
+
+            home:
+                'M2 11 12 2l10 9v11h-7v-8H9v8H2Z',
+
+            tag:
+                'M2 3h10l10 10-9 9L2 11Z ' +
+                'M7 7h.1',
+
+            ai:
+                'M12 1q1 10 11 11-10 1-11 11' +
+                'Q11 13 1 12 11 11 12 1Z',
+
+            bell:
+                'M18 8a6 6 0 0 0-12 0 ' +
+                'c0 7-3 8-3 10h18 ' +
+                'c0-2-3-3-3-10 ' +
+                'M10 22q2 2 4 0',
+
+            profile:
+                'M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10 ' +
+                'M3 23v-2a9 9 0 0 1 18 0v2',
+
+            search:
+                'M10 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16 ' +
+                'M16 16l6 6',
+
+            scan:
+                'M2 8V2h6 ' +
+                'M16 2h6v6 ' +
+                'M22 16v6h-6 ' +
+                'M8 22H2v-6',
+
+            chevron:
+                'M9 4l8 8-8 8'
+
+        };
+
+
+        function svg(name) {
+
+            return `
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+
+                    <path d="${paths[name]}"/>
+
+                </svg>
+            `;
+
+        }
+
+
+        /* =============================================
+           INITIALISE STATIC ICONS
+        ============================================== */
+
+        document
+            .querySelectorAll('[data-icon]')
+            .forEach(element => {
+
+                element.innerHTML =
+                    svg(element.dataset.icon);
+
+            });
+
+
+        document.querySelector('.bell-icon')
+            .innerHTML = svg('bell');
+
+
+        /* =============================================
+           TRANSLATIONS
+        ============================================== */
+
+        document
+            .querySelectorAll('[data-en]')
+            .forEach(element => {
+
+                element.textContent =
+                    element.dataset[language];
+
+            });
+
+
+        /* Approved welcome message line breaks */
+
+        document.querySelector('.welcome-description')
+            .innerHTML = ar
+
+            ? `
+                اكتشف مزايا حصرية في<br>
+                المطاعم، التسوق، الصحة<br>
+                والعافية، والمزيد.
+              `
+
+            : `
+                Explore exclusive privileges<br>
+                across dining, shopping,<br>
+                wellness and more.
+              `;
+
+
+        /* Arabic design does not use WELCOME BACK */
+
+        document.querySelector('.welcome-label')
+            .hidden = ar;
+
+
+        /* =============================================
+           SEARCH TRANSLATION
+        ============================================== */
+
+        const searchInput =
+            document.querySelector('.search input');
+
+        searchInput.placeholder = ar
+
+            ? 'ابحث عن العروض، العلامات التجارية، الأماكن...'
+
+            : 'Search offers, brands, places...';
+
+
+        searchInput.setAttribute(
+            'aria-label',
+            ar ? 'البحث عن العروض' : 'Search offers'
+        );
+
+
+        /* =============================================
+           HERO BACKGROUND
+        ============================================== */
+
+        document.querySelector('.hero')
+            .style.backgroundImage =
+                `url('${asset('hero')}')`;
+
+
+        /* =============================================
+           HERO DECORATIVE WAVES
+
+           R02 light-mode artwork.
+           Dark mode retains its existing CSS treatment.
+        ============================================== */
+
+        if (!dark) {
+
+            document.querySelector('.hero-waves')
+                .style.backgroundImage =
+                    "url('../assets/home-hero-waves-light.svg')";
+
+        }
+
+
+        /* =============================================
+           BOTTOM DECORATIVE WAVES
+        ============================================== */
+
+        if (!dark) {
+
+            document.querySelector('.bottom-waves')
+                .style.backgroundImage =
+                    "url('../assets/home-bottom-waves-light.svg')";
+
+        }
+
+
+        /* =============================================
+           EXISTING THEME-SPECIFIC ASSETS
+        ============================================== */
+
+        const imageAssets = [
+
+            ['.avatar', 'avatar'],
+
+            ['.digital', 'card'],
+
+            ['.coffee', 'coffee'],
+
+            ['.nike', 'nike']
+
+        ];
+
+
+        imageAssets.forEach(([selector, name]) => {
+
+            document.querySelector(selector)
+                .style.backgroundImage =
+                    `url('${asset(name)}')`;
+
+        });
+
+
+        /* =============================================
+           DARK THEME LOGO
+        ============================================== */
+
+        if (dark) {
+
+            document.querySelector('.jood').src =
+                '../assets/jood-logo-dark.webp';
+
+        }
+
+
+        /* =============================================
+           NAVIGATION BUILDER
+        ============================================== */
+
+        function nav(selector, items) {
+
+            const container =
+                document.querySelector(selector);
+
+            container.innerHTML = items.map(item => {
+
+                const [
+
+                    icon,
+                    english,
+                    arabic,
+                    href,
+                    active = false,
+                    badge = false
+
+                ] = item;
+
+                const label =
+                    ar ? arabic : english;
+
+                const tag =
+                    href ? 'a' : 'button';
+
+                const attributes = href
+
+                    ? `href="${href}"`
+
+                    : `type="button"
+                       data-action="${english}"`;
+
+                const activeClass =
+                    active ? 'active' : '';
+
+                const badgeClass =
+                    badge ? 'has-badge' : '';
+
+                const current =
+                    active ? 'aria-current="page"' : '';
+
+                return `
+
+                    <${tag}
+                        ${attributes}
+                        ${current}
+                        class="nav-item ${activeClass} ${badgeClass}"
+                        aria-label="${label}">
+
+                        <span class="nav-icon">
+
+                            ${svg(icon)}
+
+                        </span>
+
+                        <span class="nav-label">
+
+                            ${label}
+
+                        </span>
+
+                    </${tag}>
+
+                `;
+
+            }).join('');
+
+        }
+
+
+        /* =============================================
+           QUICK ACCESS NAVIGATION
+        ============================================== */
+
+        nav('.quick', [
+
+            [
+                'pin',
+                'Near Me',
+                'الأماكن القريبة'
+            ],
+
+            [
+                'gift',
+                'My JOOD',
+                'جود الخاص بي',
+                'my-jood.html',
+                false,
+                true
+            ],
+
+            [
+                'family',
+                'Family',
+                'العائلة'
+            ],
+
+            [
+                'game',
+                'Games',
+                'الألعاب'
+            ],
+
+            [
+                'wifi',
+                'Offline',
+                'الوضع دون اتصال'
+            ]
+
+        ]);
+
+
+        /* =============================================
+           BOTTOM NAVIGATION
+        ============================================== */
+
+        nav('.bottom', [
+
+            [
+                'home',
+                'Home',
+                'الرئيسية',
+                'home.html',
+                true
+            ],
+
+            [
+                'tag',
+                'Offers',
+                'العروض',
+                'offer-details.html'
+            ],
+
+            [
+                'ai',
+                'AI JOOD',
+                'جود الذكي'
+            ],
+
+            [
+                'bell',
+                'Alerts',
+                'التنبيهات',
+                null,
+                false,
+                true
+            ],
+
+            [
+                'profile',
+                'Profile',
+                'الملف الشخصي'
+            ]
+
+        ]);
+
+
+        /* =============================================
+           CATEGORY CARDS
+
+           Preserve approved language-specific order.
+        ============================================== */
+
+        const categoryNames = ar
+
+            ? [
+                'Travel',
+                'Shopping',
+                'Wellness',
+                'Dining'
+              ]
+
+            : [
+                'Dining',
+                'Shopping',
+                'Wellness',
+                'Travel'
+              ];
+
+
+        const categoryLabels = ar
+
+            ? [
+                'السفر',
+                'التسوق',
+                'الصحة والعافية',
+                'المطاعم'
+              ]
+
+            : categoryNames;
+
+
+        document.querySelector('.tiles').innerHTML =
+
+            Array.from({length: 4}, (_, index) => `
+
+                <button
+                    type="button"
+                    class="category-tile"
+                    data-action="${categoryNames[index]}"
+                    aria-label="${categoryLabels[index]}"
+                    style="
+                        background-image:
+                        url('${asset('category-' + index)}')
+                    ">
+
+                </button>
+
+            `).join('');
+
+
+        /* =============================================
+           PRESERVE LANGUAGE AND THEME ON NAVIGATION
+        ============================================== */
+
+        document.querySelectorAll('a')
+            .forEach(link => {
+
+                const url = new URL(link.href);
+
+                url.searchParams.set(
+                    'lang',
+                    language
+                );
+
+                url.searchParams.set(
+                    'theme',
+                    theme
+                );
+
+                link.href = url.href;
+
+            });
+
+
+        /* =============================================
+           DEMO ACTIONS
+        ============================================== */
+
+        const dialog =
+            document.querySelector('dialog');
+
+
+        function notice(message) {
+
+            dialog.querySelector('p').textContent =
+
+                message +
+
+                (
+                    ar
+                    ? ' — عرض تجريبي'
+                    : ' — demo preview'
+                );
+
+            if (!dialog.open) {
+
+                dialog.showModal();
+
+            }
+
+        }
+
+
+        document
+            .querySelectorAll('[data-action]')
+            .forEach(button => {
+
+                button.addEventListener('click', () => {
+
+                    notice(button.dataset.action);
+
+                });
+
+            });
+
+
+        dialog.querySelector('button')
+            .addEventListener('click', () => {
+
+                dialog.close();
+
+            });
+
+
+        /* =============================================
+           SEARCH ACTION
+        ============================================== */
+
+        document.querySelector('.search')
+            .addEventListener('submit', event => {
+
+                event.preventDefault();
+
+                notice(
+
+                    searchInput.value.trim() ||
+
+                    (ar ? 'البحث' : 'Search')
+
+                );
+
+            });
+
+
+        /* =============================================
+           FEATURED OFFERS CAROUSEL
+        ============================================== */
+
+        const offers =
+            document.querySelector('.offers');
+
+        const dots = [
+
+            ...document.querySelectorAll('.dots button')
+
+        ];
+
+
+        function setActiveDot(index) {
+
+            dots.forEach((dot, position) => {
+
+                const active = index === position;
+
+                dot.classList.toggle('active', active);
+
+                dot.setAttribute(
+                    'aria-pressed',
+                    String(active)
+                );
+
+            });
+
+        }
+
+
+        dots.forEach((button, index) => {
+
+            button.addEventListener('click', () => {
+
+                offers.children[index].scrollIntoView({
+
+                    block: 'nearest',
+
+                    inline: 'start',
+
+                    behavior: 'smooth'
+
+                });
+
+                setActiveDot(index);
+
+            });
+
+        });
+
+
+        /* Synchronise pagination when manually scrolling */
+
+        let scrollTimer;
+
+
+        offers.addEventListener('scroll', () => {
+
+            clearTimeout(scrollTimer);
+
+            scrollTimer = setTimeout(() => {
+
+                const containerRect =
+                    offers.getBoundingClientRect();
+
+                const startEdge = ar
+
+                    ? containerRect.right
+
+                    : containerRect.left;
+
+                let nearestIndex = 0;
+
+                let nearestDistance = Infinity;
+
+
+                Array.from(offers.children)
+                    .forEach((card, index) => {
+
+                        const rect =
+                            card.getBoundingClientRect();
+
+                        const cardEdge = ar
+
+                            ? rect.right
+
+                            : rect.left;
+
+                        const distance =
+                            Math.abs(cardEdge - startEdge);
+
+                        if (distance < nearestDistance) {
+
+                            nearestDistance = distance;
+
+                            nearestIndex = index;
+
+                        }
+
+                    });
+
+                setActiveDot(nearestIndex);
+
+            }, 100);
+
+        }, {passive: true});
+
+
+        setActiveDot(0);
+
+
+        /* =============================================
+           END OF JOOD HOME R02
+        ============================================== */
+
+    </script>
+
+</body>
+
+</html>

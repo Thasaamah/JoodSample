@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="250" viewBox="0 0 832 250" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65a99e"/><stop offset=".52" stop-color="#c4e8df"/><stop offset="1" stop-color="#e6f5ef"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#00483b"/><stop offset=".55" stop-color="#087d69"/><stop offset="1" stop-color="#55b8a3"/></linearGradient>
+  <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#003b30"/><stop offset=".5" stop-color="#006a57"/><stop offset="1" stop-color="#087d69"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffad39"/><stop offset=".65" stop-color="#ffd477"/><stop offset="1" stop-color="#ffbd49"/></linearGradient>
+ </defs>
+ <path fill="url(#mint)" d="M0 8 C155 102 267 187 430 205 C600 224 704 126 832 99 L832 250 H0Z"/>
+ <path fill="url(#gold)" d="M832 53 C744 63 698 107 620 138 C556 164 493 181 431 195 C596 185 714 151 832 121Z"/>
+ <path fill="#ffdf91" d="M832 67 C748 78 699 119 623 144 C707 124 767 102 832 98Z"/>
+ <path fill="url(#green)" d="M0 67 C147 100 241 212 398 250 H0Z"/>
+ <path fill="url(#deep)" d="M0 111 C132 148 210 226 320 250 H0Z"/>
+ <path fill="url(#green)" d="M832 117 C704 139 665 207 553 250 H832Z"/>
+ <path fill="#d4eee6" d="M221 197 C344 245 452 260 564 216 C534 238 512 247 495 250 H344 C295 238 254 219 221 197Z"/>
+</svg>

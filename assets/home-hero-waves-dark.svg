@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 166" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#032827" stop-opacity="0"/><stop offset=".72" stop-color="#032827"/><stop offset="1" stop-color="#032827"/></linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#00a68e"/><stop offset=".28" stop-color="#007b68"/><stop offset=".65" stop-color="#06453c"/><stop offset="1" stop-color="#032827" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ff9c19"/><stop offset=".15" stop-color="#fff1ad"/><stop offset=".48" stop-color="#ffc34c"/><stop offset="1" stop-color="#ffc34c" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <path d="M0 30 C160 42 280 22 440 29 S700 35 832 22 V166 H0Z" fill="url(#base)"/>
+  <path d="M0 63 C90 0 190 7 302 22 C440 41 580 53 832 30 L832 89 C560 75 410 62 280 47 C155 32 66 72 0 127Z" fill="url(#ribbon)"/>
+  <path d="M-5 130 C90 35 180 29 285 46 C390 63 470 72 575 73" fill="none" stroke="url(#gold)" stroke-width="10" filter="url(#glow)" opacity=".8"/>
+  <path d="M-5 130 C90 35 180 29 285 46 C390 63 470 72 575 73" fill="none" stroke="url(#gold)" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="400" viewBox="0 0 806 400" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="upper" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#f8f5fc" stop-opacity="0"/><stop offset=".65" stop-color="#eee8fa" stop-opacity=".65"/><stop offset="1" stop-color="#e4daf9"/>
+    </linearGradient>
+    <linearGradient id="lavender" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#eae0fa"/><stop offset=".52" stop-color="#d9c9f4"/><stop offset="1" stop-color="#e5dafa"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bd8de1"/><stop offset=".55" stop-color="#e8b8dc"/><stop offset="1" stop-color="#ffddc5"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffad61"/><stop offset=".55" stop-color="#ffc994"/><stop offset="1" stop-color="#ffe1cc"/>
+    </linearGradient>
+  </defs>
+  <path d="M806 12 C690 55 620 104 520 139 C345 200 170 202 0 260 L0 400 H806 Z" fill="url(#upper)"/>
+  <path d="M806 166 C665 184 560 235 425 276 C290 316 176 339 80 400 H806 Z" fill="url(#lavender)"/>
+  <path d="M388 400 C520 339 665 330 806 333 V400 Z" fill="url(#pink)"/>
+  <path d="M388 400 C520 339 665 330 806 333" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M490 400 C584 332 680 300 806 313 V400 Z" fill="url(#orange)"/>
+</svg>

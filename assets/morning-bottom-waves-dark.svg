@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 128" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="teal" x1="0" y1="1" x2=".85" y2="0"><stop stop-color="#087b70"/><stop offset=".38" stop-color="#43b39d"/><stop offset=".72" stop-color="#08705e"/><stop offset="1" stop-color="#003c36"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#003c35"/><stop offset=".5" stop-color="#176c4c"/><stop offset="1" stop-color="#00453b"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="1" x2=".9" y2="0"><stop stop-color="#426a42"/><stop offset=".42" stop-color="#a78a26"/><stop offset=".76" stop-color="#ffb51a"/><stop offset="1" stop-color="#ff8500"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#eab54a" stop-opacity="0"/><stop offset=".45" stop-color="#fff5b1"/><stop offset=".85" stop-color="#ffcc49"/><stop offset="1" stop-color="#ff9b12" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+ </defs>
+ <path d="M48 128 C185 56 325 34 478 55 C610 72 704 50 832 14 L832 128Z" fill="url(#teal)"/>
+ <path d="M180 128 C315 62 421 59 553 77 C660 89 744 56 832 35 L832 128Z" fill="#003e37"/>
+ <path d="M330 128 C485 31 660 8 832 24 L832 128Z" fill="url(#green)"/>
+ <path d="M432 128 C570 44 712 12 832 26 L832 79 C727 57 631 91 551 128Z" fill="url(#gold)"/>
+ <path d="M432 128 C570 44 712 12 832 26" fill="none" stroke="url(#edge)" stroke-width="7" filter="url(#glow)"/>
+ <path d="M432 128 C570 44 712 12 832 26" fill="none" stroke="url(#edge)" stroke-width="1.7"/>
+ <path d="M551 128 C650 83 742 61 832 79 L832 128Z" fill="#205b40"/>
+</svg>

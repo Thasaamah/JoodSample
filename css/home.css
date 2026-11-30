@@ -1,0 +1,2496 @@
+/* ============================================================
+   JOOD PRIVILEGE PROGRAM
+   QATAR FOUNDATION - PHASE II
+
+   SCREEN 05 - HOME DASHBOARD
+   REVISION R02 - PIXEL MATCH STYLING
+
+   ENGLISH / ARABIC
+   LIGHT / DARK MODE
+   ============================================================ */
+
+
+/* ============================================================
+   01. GLOBAL RESET
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button,
+a {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    border: 0;
+    color: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid #FF7900;
+    outline-offset: 2px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ============================================================
+   02. HOME DASHBOARD CONTAINER
+   ============================================================ */
+
+.home {
+
+    --jood-green: #00483C;
+    --jood-green-dark: #00382E;
+    --jood-orange: #FF7900;
+    --jood-text: #092F28;
+    --jood-secondary-text: #263D45;
+    --jood-white: #FFFFFF;
+
+    container-type: inline-size;
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        linear-gradient(
+            180deg,
+            #D9EBF8 0%,
+            #EDF6FC 17%,
+            #FFFFFF 33%,
+            #F8FAFA 75%,
+            #F0F7F5 100%
+        );
+
+    color: var(--jood-text);
+
+    direction: ltr;
+}
+
+
+/* ============================================================
+   03. GLOBAL ARABIC TYPOGRAPHY
+   ============================================================ */
+
+html[lang="ar"] .home {
+
+    font-family:
+        var(
+            --jood-font-arabic,
+            'Tajawal',
+            Tahoma,
+            Arial,
+            sans-serif
+        );
+
+    letter-spacing: 0;
+}
+
+
+/* ============================================================
+   04. CONTINUOUS HERO BACKGROUND
+
+   Artwork extends behind the status bar and header.
+   No visible horizontal seam.
+   ============================================================ */
+
+.hero {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 31.8%;
+
+    background-image:
+        url('../assets/home-hero-en-light.webp');
+
+    background-position: center center;
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    z-index: -3;
+
+    pointer-events: none;
+
+    filter: none;
+
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+
+/* Soft overlay for readable welcome text */
+
+.hero::after {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(235, 245, 252, 0.32) 0%,
+            rgba(235, 245, 252, 0.12) 35%,
+            transparent 65%
+        );
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   05. HERO DECORATIVE WAVES
+   ============================================================ */
+
+.hero-waves {
+
+    position: absolute;
+
+    top: 24.2%;
+    left: 0;
+
+    width: 100%;
+    height: 9.4%;
+
+    background-image:
+        url('../assets/home-hero-waves-light.svg');
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    z-index: -2;
+
+    pointer-events: none;
+
+    transform: none;
+
+    opacity: 1;
+}
+
+
+/* ============================================================
+   06. MOBILE STATUS BAR
+   ============================================================ */
+
+.status {
+
+    position: absolute;
+
+    top: 1.15%;
+    left: 7.5%;
+    right: 6.2%;
+
+    height: 2.3%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    color: #10191E;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 3.65cqw;
+
+    font-weight: 700;
+
+    direction: ltr;
+
+    z-index: 10;
+}
+
+.status b {
+
+    font-weight: 700;
+}
+
+.status .status-icons {
+
+    display: block;
+
+    width: 19.2cqw;
+    height: auto;
+
+    flex-shrink: 0;
+
+    fill: none;
+
+    stroke: none;
+}
+
+
+/* ============================================================
+   07. HEADER AND BRANDING
+   ============================================================ */
+
+.home-header,
+.home > header {
+
+    position: absolute;
+
+    top: 4%;
+    left: 5.5%;
+    right: 5.3%;
+
+    height: 5.8%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 2.7cqw;
+
+    direction: ltr;
+
+    z-index: 10;
+}
+
+
+/* Qatar Foundation logo */
+
+header .qf {
+
+    display: block;
+
+    width: 20%;
+
+    height: auto;
+
+    max-height: 100%;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    flex-shrink: 0;
+}
+
+
+/* JOOD logo */
+
+header .jood {
+
+    display: block;
+
+    width: 24%;
+
+    height: auto;
+
+    max-height: 100%;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    flex-shrink: 0;
+}
+
+
+/* Vertical separator */
+
+header .logo-divider,
+header > i {
+
+    display: block;
+
+    width: 1px;
+
+    height: 88%;
+
+    background: #667C7D;
+
+    opacity: 0.75;
+
+    flex-shrink: 0;
+}
+
+
+/* ============================================================
+   08. HEADER ACTION BUTTONS
+   ============================================================ */
+
+header button {
+
+    position: relative;
+
+    width: 10.8cqw;
+    height: 10.8cqw;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    padding: 0;
+
+    color: #00483C;
+}
+
+
+/* Notification button */
+
+.bell {
+
+    margin-left: auto;
+
+    display: grid;
+
+    place-items: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.95),
+            rgba(231, 242, 249, 0.75)
+        );
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 0.7cqw 2.2cqw rgba(29, 65, 85, 0.14),
+        inset 0 0 1cqw rgba(255, 255, 255, 0.7);
+}
+
+.bell-icon {
+
+    display: grid;
+
+    place-items: center;
+}
+
+.bell svg {
+
+    width: 5.2cqw;
+    height: 5.2cqw;
+
+    stroke-width: 1.7;
+}
+
+
+/* Notification badge */
+
+.bell::after {
+
+    content: '';
+
+    position: absolute;
+
+    top: 10%;
+    right: 9%;
+
+    width: 2.3cqw;
+    height: 2.3cqw;
+
+    border-radius: 50%;
+
+    background: #FF7900;
+
+    border: 0.4cqw solid #FFFFFF;
+
+    box-shadow:
+        0 0.3cqw 0.8cqw rgba(0, 0, 0, 0.12);
+}
+
+
+/* Profile avatar */
+
+.avatar {
+
+    width: 11.5cqw;
+    height: 11.5cqw;
+
+    background-color: #FFFFFF;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border: 0.45cqw solid #A43AB9;
+
+    box-shadow:
+        0 0.6cqw 1.8cqw rgba(64, 35, 81, 0.18);
+
+    overflow: hidden;
+}
+
+
+/* ============================================================
+   09. PERSONALISED WELCOME SECTION
+   ============================================================ */
+
+.greeting {
+
+    position: absolute;
+
+    top: 11.7%;
+
+    left: 7%;
+
+    width: 53%;
+
+    color: #00483C;
+
+    z-index: 3;
+}
+
+
+/* Welcome back label */
+
+.greeting small,
+.welcome-label {
+
+    display: block;
+
+    font-size: 2.05cqw;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.55cqw;
+
+    color: #00483C;
+
+    margin-bottom: 1.4cqw;
+}
+
+
+/* Hello, Irfan */
+
+.greeting h1 {
+
+    font-size: 7.35cqw;
+
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing: -0.3cqw;
+
+    margin: 0 0 1.6cqw;
+
+    white-space: nowrap;
+
+    color: #00483C;
+}
+
+
+/* Welcome description */
+
+.greeting p,
+.welcome-description {
+
+    font-size: 3.15cqw;
+
+    font-weight: 500;
+
+    line-height: 1.32;
+
+    letter-spacing: -0.05cqw;
+
+    margin: 0;
+
+    width: 100%;
+
+    color: #253A42;
+}
+
+
+/* Orange decorative underline */
+
+.greeting i,
+.greeting-underline {
+
+    display: block;
+
+    width: 9.5cqw;
+
+    height: 0.95cqw;
+
+    margin-top: 2.2cqw;
+
+    border-radius: 2cqw;
+
+    background: #FF7900;
+
+    box-shadow: none;
+}
+
+.greeting::before,
+.greeting::after {
+
+    content: none;
+}
+
+
+/* ============================================================
+   10. PREMIUM FLOATING SEARCH BAR
+   ============================================================ */
+
+.search {
+
+    position: absolute;
+
+    top: 27%;
+
+    left: 6.5%;
+    right: 6.5%;
+
+    height: 4.35%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 2.7cqw;
+
+    padding: 0 3.8cqw;
+
+    margin: 0;
+
+    border-radius: 10cqw;
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFFFF,
+            #F9FCFC
+        );
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 1.4cqw 3.5cqw rgba(0, 55, 49, 0.16),
+        0 0.3cqw 0.9cqw rgba(0, 55, 49, 0.06);
+
+    color: #00483C;
+
+    z-index: 6;
+}
+
+
+/* Search icon */
+
+.search-icon {
+
+    display: grid;
+
+    place-items: center;
+
+    flex-shrink: 0;
+}
+
+.search-icon svg {
+
+    width: 4.8cqw;
+    height: 4.8cqw;
+
+    stroke-width: 1.8;
+}
+
+
+/* Search input */
+
+.search input {
+
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+
+    border: 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    outline: none;
+
+    font-size: 3cqw;
+
+    font-weight: 500;
+
+    color: #253B40;
+}
+
+.search input::placeholder {
+
+    color: #77848A;
+
+    opacity: 1;
+}
+
+.search input::-webkit-search-cancel-button {
+
+    -webkit-appearance: none;
+}
+
+
+/* QR scanner */
+
+.search button,
+.scan-button {
+
+    display: grid;
+
+    place-items: center;
+
+    background: transparent;
+
+    padding: 0;
+
+    flex-shrink: 0;
+
+    color: #00483C;
+}
+
+.scan-button svg {
+
+    width: 5.1cqw;
+    height: 5.1cqw;
+
+    stroke-width: 1.8;
+}
+
+
+/* ============================================================
+   11. DIGITAL JOOD MEMBERSHIP CARD
+   ============================================================ */
+
+.digital {
+
+    position: absolute;
+
+    top: 33%;
+
+    left: 4.2%;
+    right: 4.2%;
+
+    height: 14.3%;
+
+    display: block;
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border-radius: 4.8cqw;
+
+    box-shadow:
+        0 1.6cqw 3.5cqw rgba(0, 55, 43, 0.17),
+        0 0.3cqw 1cqw rgba(0, 55, 43, 0.08);
+
+    overflow: hidden;
+
+    z-index: 3;
+}
+
+.digital:active {
+
+    transform: scale(0.99);
+}
+
+
+/* ============================================================
+   12. GLOBAL SVG ICON CONFIGURATION
+   ============================================================ */
+
+svg {
+
+    display: block;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+    width: 5cqw;
+    height: 5cqw;
+}
+
+
+/* Status bar SVG must not inherit normal icon stroke */
+
+.status svg {
+
+    stroke: none;
+}
+
+
+/* ============================================================
+   13. QUICK ACCESS NAVIGATION
+   ============================================================ */
+
+.quick {
+
+    position: absolute;
+
+    top: 48.9%;
+
+    left: 6.6%;
+    right: 6.6%;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 2.7cqw;
+
+    direction: ltr;
+
+    z-index: 3;
+}
+
+
+/* Navigation items */
+
+.quick .nav-item,
+.quick a,
+.quick button {
+
+    flex: 1;
+
+    min-width: 0;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    text-align: center;
+
+    background: transparent;
+
+    padding: 0;
+
+    color: #15382F;
+
+    font-size: 2.55cqw;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+
+/* Quick access icon container */
+
+.quick .nav-icon {
+
+    position: relative;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 100%;
+
+    height: 10.1cqw;
+
+    border-radius: 3.4cqw;
+
+    margin-bottom: 1.25cqw;
+
+    color: #005244;
+
+    background:
+        linear-gradient(
+            145deg,
+            #EAF3F0,
+            #DCEBE7
+        );
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 0.5cqw 1.2cqw rgba(0, 72, 60, 0.06);
+}
+
+
+/* Quick access text */
+
+.quick .nav-label {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    margin: 0;
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    box-shadow: none;
+
+    color: inherit;
+}
+
+
+/* Quick access SVG */
+
+.quick svg {
+
+    width: 6.2cqw;
+    height: 6.2cqw;
+
+    stroke-width: 1.7;
+}
+
+
+/* My JOOD badge */
+
+.quick .has-badge .nav-icon::after {
+
+    content: '';
+
+    position: absolute;
+
+    top: 5%;
+    right: 5%;
+
+    width: 2.3cqw;
+    height: 2.3cqw;
+
+    border-radius: 50%;
+
+    background: #FF7900;
+
+    border: 0.4cqw solid #FFFFFF;
+}
+
+
+/* ============================================================
+   14. CATEGORY AND FEATURED SECTION POSITIONS
+   ============================================================ */
+
+.categories,
+.featured {
+
+    position: absolute;
+
+    left: 4.2%;
+    right: 4.2%;
+
+    z-index: 3;
+}
+
+.categories {
+
+    top: 56.5%;
+}
+
+.featured {
+
+    top: 69.7%;
+}
+
+
+/* ============================================================
+   15. SECTION HEADINGS
+   ============================================================ */
+
+.section-head {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 2cqw;
+
+    margin-bottom: 2.1cqw;
+}
+
+.section-head h2 {
+
+    font-size: 4.15cqw;
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    letter-spacing: -0.12cqw;
+
+    color: #00483C;
+
+    margin: 0;
+}
+
+
+/* See all button */
+
+.section-head button,
+.see-all {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 0.6cqw;
+
+    padding: 0;
+
+    background: transparent;
+
+    color: #F87500;
+
+    font-size: 2.65cqw;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.see-all .chevron {
+
+    display: grid;
+
+    place-items: center;
+}
+
+.see-all .chevron svg {
+
+    width: 2.9cqw;
+    height: 2.9cqw;
+
+    stroke-width: 2.1;
+}
+
+
+/* ============================================================
+   16. CATEGORY TILES
+   ============================================================ */
+
+.tiles {
+
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 1.4cqw;
+
+    width: 100%;
+
+    direction: ltr;
+}
+
+.tiles button,
+.category-tile {
+
+    flex: 1;
+
+    min-width: 0;
+
+    height: 19.2cqw;
+
+    padding: 0;
+
+    border-radius: 3.5cqw;
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 0.7cqw 1.8cqw rgba(0, 0, 0, 0.08);
+
+    overflow: hidden;
+}
+
+.category-tile:active {
+
+    transform: scale(0.98);
+}
+
+
+/* ============================================================
+   17. FEATURED OFFER CAROUSEL
+   ============================================================ */
+
+.offers {
+
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 2cqw;
+
+    height: 32.5cqw;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+
+    margin-right: -4.4cqw;
+
+    scroll-snap-type: x mandatory;
+
+    overscroll-behavior-inline: contain;
+
+    -webkit-overflow-scrolling: touch;
+
+    padding-bottom: 0.5cqw;
+}
+
+.offers::-webkit-scrollbar {
+
+    display: none;
+}
+
+.offers > * {
+
+    flex: none;
+
+    height: 100%;
+
+    display: block;
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border-radius: 4.1cqw;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 0.7cqw 1.8cqw rgba(0, 0, 0, 0.1);
+
+    scroll-snap-align: start;
+
+    overflow: hidden;
+}
+
+
+/* Caribou offer */
+
+.coffee {
+
+    width: 77%;
+}
+
+
+/* Nike offer */
+
+.nike {
+
+    width: 21%;
+}
+
+
+/* More offers */
+
+.more {
+
+    width: 65%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #087C68,
+            #00483C
+        );
+
+    color: #FFFFFF;
+
+    font-size: 4cqw;
+
+    font-weight: 700;
+
+    padding: 4cqw;
+}
+
+
+/* ============================================================
+   18. CAROUSEL PAGINATION
+   ============================================================ */
+
+.dots {
+
+    position: absolute;
+
+    top: 89%;
+
+    left: 0;
+    right: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 1.7cqw;
+
+    direction: ltr;
+
+    z-index: 4;
+}
+
+.dots button {
+
+    width: 1.9cqw;
+    height: 1.9cqw;
+
+    padding: 0;
+
+    border: 0;
+
+    border-radius: 50%;
+
+    background: #B8C5C3;
+}
+
+.dots button.active {
+
+    background: #005143;
+}
+
+
+/* ============================================================
+   19. BOTTOM DECORATIVE ARTWORK
+
+   Replaces previous rotated CSS ellipse.
+   ============================================================ */
+
+.waves,
+.bottom-waves {
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    bottom: 0;
+
+    width: 100%;
+
+    height: 13.5%;
+
+    background-image:
+        url('../assets/home-bottom-waves-light.svg');
+
+    background-position: center bottom;
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    border-radius: 0;
+
+    transform: none;
+
+    opacity: 1;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* ============================================================
+   20. PREMIUM FLOATING BOTTOM NAVIGATION
+   ============================================================ */
+
+.bottom {
+
+    position: absolute;
+
+    bottom: 1.7%;
+
+    left: 3.2%;
+    right: 3.2%;
+
+    height: 6.4%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 0.8cqw;
+
+    padding: 0.9cqw 2.2cqw;
+
+    border-radius: 10cqw;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.98),
+            rgba(247, 252, 250, 0.97)
+        );
+
+    border:
+        1px solid rgba(255, 255, 255, 0.95);
+
+    color: #213D3C;
+
+    box-shadow:
+        0 1.2cqw 3cqw rgba(0, 55, 43, 0.14);
+
+    z-index: 8;
+}
+
+
+/* Bottom navigation items */
+
+.bottom .nav-item,
+.bottom a,
+.bottom button {
+
+    flex: 1;
+
+    min-width: 0;
+
+    height: 100%;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 0.5cqw;
+
+    padding: 0.7cqw 0;
+
+    border-radius: 6.5cqw;
+
+    background: transparent;
+
+    text-align: center;
+
+    font-size: 2.35cqw;
+
+    font-weight: 700;
+
+    line-height: 1.15;
+
+    white-space: nowrap;
+
+    color: inherit;
+}
+
+
+/* Bottom navigation icon */
+
+.bottom .nav-icon {
+
+    display: grid;
+
+    place-items: center;
+
+    position: relative;
+
+    margin: 0;
+}
+
+.bottom .nav-icon svg {
+
+    width: 5.6cqw;
+    height: 5.6cqw;
+
+    stroke-width: 1.7;
+}
+
+
+/* Bottom navigation label */
+
+.bottom .nav-label {
+
+    display: block;
+
+    margin: 0;
+
+    padding: 0;
+
+    font-size: inherit;
+
+    font-weight: inherit;
+
+    line-height: inherit;
+}
+
+
+/* Active Home item */
+
+.bottom .nav-item.active,
+.bottom a[aria-current="page"] {
+
+    background:
+        linear-gradient(
+            145deg,
+            #00917A 0%,
+            #006C59 45%,
+            #00483C 100%
+        );
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 0.6cqw 1.5cqw rgba(0, 72, 60, 0.2),
+        inset 0 0.3cqw 0.8cqw rgba(255, 255, 255, 0.12);
+}
+
+
+/* Filled active Home icon */
+
+.bottom .active .nav-icon svg {
+
+    fill: #FFFFFF;
+
+    stroke: #FFFFFF;
+
+    stroke-width: 1.1;
+}
+
+
+/* Bottom notification badge */
+
+.bottom .has-badge .nav-icon::after {
+
+    content: '';
+
+    position: absolute;
+
+    top: -0.4cqw;
+    right: -0.8cqw;
+
+    width: 2.15cqw;
+    height: 2.15cqw;
+
+    border-radius: 50%;
+
+    background: #FF7900;
+
+    border: 0.35cqw solid #FFFFFF;
+}
+
+
+/* ============================================================
+   21. MOBILE HOME INDICATOR
+   ============================================================ */
+
+.indicator {
+
+    position: absolute;
+
+    bottom: 0.55%;
+
+    left: 34%;
+
+    width: 32%;
+
+    height: 0.38%;
+
+    border-radius: 3cqw;
+
+    background: #101616;
+
+    z-index: 10;
+}
+
+
+/* ============================================================
+   22. ARABIC LIGHT THEME
+
+   Preserve approved visual arrangement.
+   Apply RTL only where required.
+   ============================================================ */
+
+html[lang="ar"] .home {
+
+    direction: ltr;
+}
+
+html[lang="ar"] .status,
+html[lang="ar"] .home-header,
+html[lang="ar"] .quick,
+html[lang="ar"] .tiles {
+
+    direction: ltr;
+}
+
+
+/* Arabic welcome */
+
+html[lang="ar"] .greeting {
+
+    top: 12%;
+
+    left: 7%;
+
+    width: 52%;
+
+    text-align: left;
+}
+
+html[lang="ar"] .greeting small {
+
+    display: none;
+}
+
+html[lang="ar"] .greeting h1 {
+
+    direction: rtl;
+
+    text-align: left;
+
+    font-size: 5.5cqw;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0;
+
+    white-space: normal;
+
+    margin-bottom: 1.6cqw;
+}
+
+html[lang="ar"] .greeting p {
+
+    direction: rtl;
+
+    text-align: left;
+
+    font-size: 3.45cqw;
+
+    font-weight: 500;
+
+    line-height: 1.35;
+
+    letter-spacing: 0;
+}
+
+html[lang="ar"] .greeting i {
+
+    margin-top: 2cqw;
+}
+
+
+/* Arabic search */
+
+html[lang="ar"] .search input {
+
+    direction: rtl;
+
+    text-align: right;
+
+    font-size: 3.2cqw;
+
+    font-weight: 500;
+}
+
+
+/* Arabic section headings */
+
+html[lang="ar"] .section-head {
+
+    direction: rtl;
+}
+
+html[lang="ar"] .section-head h2 {
+
+    font-size: 4.5cqw;
+
+    font-weight: 800;
+
+    letter-spacing: 0;
+}
+
+html[lang="ar"] .see-all {
+
+    font-size: 3cqw;
+
+    font-weight: 700;
+}
+
+html[lang="ar"] .see-all .chevron {
+
+    transform: scaleX(-1);
+}
+
+
+/* Arabic quick access labels */
+
+html[lang="ar"] .quick .nav-item {
+
+    font-size: 2.55cqw;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    white-space: normal;
+}
+
+html[lang="ar"] .quick .nav-label {
+
+    direction: rtl;
+}
+
+
+/* Arabic featured offers */
+
+html[lang="ar"] .offers {
+
+    direction: rtl;
+
+    margin-right: 0;
+
+    margin-left: -4.4cqw;
+}
+
+html[lang="ar"] .more {
+
+    direction: rtl;
+}
+
+
+/* Arabic bottom navigation */
+
+html[lang="ar"] .bottom {
+
+    direction: rtl;
+}
+
+html[lang="ar"] .bottom .nav-item {
+
+    font-size: 2.45cqw;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   23. DARK THEME BACKGROUND
+   ============================================================ */
+
+html.dark .home {
+
+    --jood-text: #F5FAF9;
+
+    --jood-secondary-text: #BCD4D1;
+
+    background:
+        radial-gradient(
+            ellipse at 10% 95%,
+            rgba(0, 110, 91, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            155deg,
+            #073C3B 0%,
+            #032C2D 25%,
+            #002322 70%,
+            #003A34 100%
+        );
+
+    color: #FFFFFF;
+}
+
+
+/* ============================================================
+   24. DARK THEME HERO
+
+   Retain existing language-specific dark WebP assets.
+   ============================================================ */
+
+html.dark .hero {
+
+    top: 9.35%;
+
+    height: 19%;
+
+    background-size: 100% 100%;
+
+    -webkit-mask-image:
+        linear-gradient(
+            #000 90%,
+            transparent
+        );
+
+    mask-image:
+        linear-gradient(
+            #000 90%,
+            transparent
+        );
+}
+
+html.dark .hero::after {
+
+    content: none;
+}
+
+
+/* Dedicated dark waves will be introduced later */
+
+html.dark .hero-waves {
+
+    display: none;
+}
+
+
+/* ============================================================
+   25. DARK THEME HEADER
+   ============================================================ */
+
+html.dark .status {
+
+    color: #FFFFFF;
+}
+
+html.dark header .qf {
+
+    filter: brightness(0) invert(1);
+}
+
+html.dark header .jood {
+
+    filter: none;
+}
+
+html.dark header .logo-divider {
+
+    background: #C1D9D5;
+
+    opacity: 0.7;
+}
+
+html.dark .bell {
+
+    background:
+        linear-gradient(
+            145deg,
+            #215753,
+            #103C39
+        );
+
+    color: #FFFFFF;
+
+    border:
+        1px solid rgba(162, 223, 214, 0.25);
+
+    box-shadow:
+        0 0.8cqw 2cqw rgba(0, 0, 0, 0.18);
+}
+
+html.dark .bell::after {
+
+    border-color: #164B46;
+}
+
+html.dark .avatar {
+
+    border-color: #AA58C4;
+}
+
+
+/* ============================================================
+   26. DARK THEME WELCOME SECTION
+   ============================================================ */
+
+html.dark .greeting,
+
+html.dark .greeting small,
+
+html.dark .greeting h1 {
+
+    color: #F6FAFA;
+}
+
+html.dark .greeting p {
+
+    color: #D5E5E3;
+}
+
+html.dark .greeting i {
+
+    background: #FF7900;
+}
+
+
+/* ============================================================
+   27. DARK THEME SEARCH BAR
+   ============================================================ */
+
+html.dark .search {
+
+    background:
+        linear-gradient(
+            180deg,
+            #164B48,
+            #073A37
+        );
+
+    color: #FFFFFF;
+
+    border:
+        1px solid rgba(143, 204, 196, 0.65);
+
+    box-shadow:
+        0 1cqw 3cqw rgba(0, 0, 0, 0.25);
+}
+
+html.dark .search input {
+
+    color: #FFFFFF;
+}
+
+html.dark .search input::placeholder {
+
+    color: #C6DAD7;
+}
+
+html.dark .scan-button {
+
+    color: #FFFFFF;
+}
+
+
+/* ============================================================
+   28. DARK THEME DIGITAL CARD
+   ============================================================ */
+
+html.dark .digital {
+
+    box-shadow:
+        0 1.5cqw 3.5cqw rgba(0, 0, 0, 0.3);
+}
+
+
+/* ============================================================
+   29. DARK THEME QUICK ACCESS
+   ============================================================ */
+
+html.dark .quick .nav-item {
+
+    color: #F1F8F7;
+}
+
+html.dark .quick .nav-icon {
+
+    background:
+        linear-gradient(
+            145deg,
+            #20524D,
+            #103D39
+        );
+
+    color: #FFFFFF;
+
+    border:
+        1px solid rgba(105, 179, 169, 0.35);
+
+    box-shadow:
+        inset 0 0 1cqw rgba(255, 255, 255, 0.04);
+}
+
+html.dark .quick .nav-label {
+
+    color: #F1F8F7;
+
+    background: transparent;
+
+    border: 0;
+}
+
+html.dark .quick .has-badge .nav-icon::after {
+
+    border-color: #164B46;
+}
+
+
+/* ============================================================
+   30. DARK THEME CATEGORIES AND OFFERS
+   ============================================================ */
+
+html.dark .section-head h2 {
+
+    color: #F5FAFA;
+}
+
+html.dark .see-all {
+
+    color: #FF9A38;
+}
+
+html.dark .category-tile {
+
+    border-color: rgba(161, 212, 205, 0.35);
+
+    box-shadow:
+        0 0.8cqw 2cqw rgba(0, 0, 0, 0.2);
+}
+
+html.dark .offers > * {
+
+    border-color: rgba(175, 220, 214, 0.5);
+
+    box-shadow:
+        0 0.8cqw 2cqw rgba(0, 0, 0, 0.2);
+}
+
+html.dark .dots button {
+
+    background: #658581;
+}
+
+html.dark .dots button.active {
+
+    background: #FFFFFF;
+}
+
+
+/* ============================================================
+   31. DARK THEME BOTTOM WAVES
+
+   Retain previous dark treatment until dedicated
+   dark-theme SVG artwork is created.
+   ============================================================ */
+
+html.dark .bottom-waves {
+
+    bottom: -8%;
+
+    left: -15%;
+
+    width: 130%;
+
+    height: 20%;
+
+    border-radius: 50%;
+
+    background-image:
+        linear-gradient(
+            155deg,
+            #007A68,
+            #286B61 45%,
+            #D68A27 70%,
+            #00624E
+        );
+
+    transform: rotate(8deg);
+
+    opacity: 0.85;
+}
+
+
+/* ============================================================
+   32. DARK THEME BOTTOM NAVIGATION
+   ============================================================ */
+
+html.dark .bottom {
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(20, 74, 68, 0.98),
+            rgba(5, 47, 44, 0.98)
+        );
+
+    color: #FFFFFF;
+
+    border:
+        1px solid rgba(134, 203, 194, 0.65);
+
+    box-shadow:
+        0 1.2cqw 3cqw rgba(0, 0, 0, 0.3);
+}
+
+html.dark .bottom .nav-item.active {
+
+    background:
+        linear-gradient(
+            145deg,
+            #0A9C82,
+            #006653 55%,
+            #00483C
+        );
+
+    color: #FFFFFF;
+}
+
+html.dark .bottom .has-badge .nav-icon::after {
+
+    border-color: #164B46;
+}
+
+html.dark .indicator {
+
+    background: #EAF6F3;
+}
+
+
+/* ============================================================
+   33. ARABIC DARK THEME
+
+   Retain existing approved-reference positioning.
+   ============================================================ */
+
+html.dark[lang="ar"] .categories {
+
+    top: 55.5%;
+}
+
+html.dark[lang="ar"] .featured {
+
+    top: 68.2%;
+}
+
+html.dark[lang="ar"] .offers {
+
+    height: 30.6cqw;
+}
+
+html.dark[lang="ar"] .dots {
+
+    top: 86.5%;
+}
+
+html.dark[lang="ar"] .bottom {
+
+    bottom: 3.6%;
+}
+
+
+/* ============================================================
+   34. DEMO DIALOG
+   ============================================================ */
+
+dialog {
+
+    width: max-content;
+
+    min-width: 55%;
+
+    max-width: 85%;
+
+    border: 0;
+
+    border-radius: 4cqw;
+
+    padding: 5cqw;
+
+    background: #FFFFFF;
+
+    color: #00483C;
+
+    text-align: center;
+
+    box-shadow:
+        0 3cqw 8cqw rgba(0, 0, 0, 0.25);
+}
+
+dialog p {
+
+    margin: 0 0 4cqw;
+
+    font-size: 3.8cqw;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+dialog button {
+
+    background:
+        linear-gradient(
+            145deg,
+            #00806C,
+            #00483C
+        );
+
+    color: #FFFFFF;
+
+    border-radius: 2.5cqw;
+
+    padding: 2cqw 6cqw;
+
+    font-weight: 700;
+}
+
+dialog::backdrop {
+
+    background: rgba(0, 25, 21, 0.55);
+
+    backdrop-filter: blur(3px);
+}
+
+html.dark dialog {
+
+    background: #123D38;
+
+    color: #FFFFFF;
+
+    border:
+        1px solid rgba(135, 207, 195, 0.4);
+}
+
+html[lang="ar"] dialog {
+
+    direction: rtl;
+
+    font-family:
+        var(
+            --jood-font-arabic,
+            'Tajawal',
+            Tahoma,
+            Arial,
+            sans-serif
+        );
+}
+
+
+/* ============================================================
+   35. INTERACTION STATES
+   ============================================================ */
+
+.bell:active,
+.avatar:active,
+.quick .nav-item:active,
+.bottom .nav-item:active {
+
+    transform: scale(0.96);
+}
+
+.digital,
+.category-tile,
+.bell,
+.avatar,
+.quick .nav-item,
+.bottom .nav-item {
+
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease;
+}
+
+
+/* ============================================================
+   36. REDUCED MOTION ACCESSIBILITY
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* ============================================================
+   END OF JOOD HOME DASHBOARD
+   R02 - PIXEL MATCH STYLING
+   ============================================================ */
+
+/* ============================================================
+   37. R03 - ARABIC LIGHT ONLY
+   Existing R02 rules remain unchanged.
+   ============================================================ */
+html[lang="ar"]:not(.dark) .hero {
+    height: 31.8%;
+    background-image: url('../assets/home-hero-ar-light.webp');
+    background-position: center top;
+    background-size: 100% 100%;
+}
+html[lang="ar"]:not(.dark) .greeting {
+    top: 12.1%;
+    left: 7.2%;
+    width: 47%;
+}
+html[lang="ar"]:not(.dark) .greeting h1 {
+    width: max-content;
+    max-width: none;
+    white-space: nowrap;
+    font-size: 4.65cqw;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 2.2cqw;
+}
+html[lang="ar"]:not(.dark) .greeting p {
+    font-size: 3.15cqw;
+    font-weight: 500;
+    line-height: 1.17;
+    white-space: nowrap;
+    color: #172a35;
+}
+html[lang="ar"]:not(.dark) .greeting i {
+    width: 8.7cqw;
+    height: .8cqw;
+    margin-top: 2.2cqw;
+}
+html[lang="ar"]:not(.dark) .search {
+    top: 27.1%;
+    height: 4.05%;
+    gap: 2cqw;
+}
+html[lang="ar"]:not(.dark) .search input {
+    font-size: 3.05cqw;
+    font-weight: 600;
+}
+html[lang="ar"]:not(.dark) .search input::placeholder {
+    color: #35424b;
+}
+html[lang="ar"]:not(.dark) .quick {
+    top: 48.9%;
+    left: 6.8%;
+    right: 6.4%;
+    gap: 2.2cqw;
+}
+html[lang="ar"]:not(.dark) .quick .nav-icon {
+    width: 92%;
+    height: 8.8cqw;
+    margin-bottom: .9cqw;
+}
+html[lang="ar"]:not(.dark) .quick svg {
+    width: 6.5cqw;
+    height: 6.5cqw;
+}
+html[lang="ar"]:not(.dark) .quick .nav-item {
+    font-size: 2.25cqw;
+    font-weight: 700;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+html[lang="ar"]:not(.dark) .quick .nav-label {
+    width: max-content;
+    white-space: nowrap;
+}
+html[lang="ar"]:not(.dark) .categories { top: 56.1%; }
+html[lang="ar"]:not(.dark) .featured { top: 69.7%; }
+html[lang="ar"]:not(.dark) .section-head h2 {
+    font-size: 4.1cqw;
+    line-height: 1.15;
+}
+html[lang="ar"]:not(.dark) .section-head .see-all {
+    font-size: 2.9cqw;
+}
+html[lang="ar"]:not(.dark) .section-head {
+    margin-bottom: 2.2cqw;
+}
+html[lang="ar"]:not(.dark) .bottom {
+    bottom: 1.7%;
+    height: 6.35%;
+    padding: .9cqw 3.1cqw;
+    gap: .6cqw;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-item {
+    font-size: 2.55cqw;
+    font-weight: 600;
+    gap: .65cqw;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-item.active {
+    flex: 1.12;
+    font-weight: 800;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-icon svg {
+    width: 5.8cqw;
+    height: 5.8cqw;
+}
+html[lang="ar"]:not(.dark) .bottom .has-badge .nav-icon::after {
+    right: auto;
+    left: -.8cqw;
+}
+html[lang="ar"]:not(.dark) .indicator {
+    left: 37.4%;
+    width: 25.2%;
+}
+
+
+/* ============================================================
+   38. R04 - ARABIC LIGHT FINAL TYPOGRAPHY REFINEMENT
+   R02 and R03 retained; English and dark themes untouched.
+   ============================================================ */
+html[lang="ar"]:not(.dark) .greeting h1 {
+    font-size: 5.3cqw;
+    font-weight: 900;
+    line-height: 1.15;
+    white-space: nowrap;
+    margin-bottom: 2.2cqw;
+}
+html[lang="ar"]:not(.dark) .greeting p {
+    font-size: 3.35cqw;
+    font-weight: 500;
+    line-height: 1.17;
+}
+html[lang="ar"]:not(.dark) .search input {
+    font-size: 2.95cqw;
+    font-weight: 500;
+}
+html[lang="ar"]:not(.dark) .quick .nav-icon {
+    width: 96%;
+    height: 9.2cqw;
+    margin-bottom: 1cqw;
+}
+html[lang="ar"]:not(.dark) .quick .nav-item {
+    font-size: 2.35cqw;
+    font-weight: 700;
+    white-space: nowrap;
+}
+html[lang="ar"]:not(.dark) .section-head h2 {
+    font-size: 4.1cqw;
+    font-weight: 900;
+}
+html[lang="ar"]:not(.dark) .section-head .see-all {
+    font-size: 3.1cqw;
+    font-weight: 700;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-item {
+    font-size: 2.45cqw;
+    font-weight: 500;
+    gap: .7cqw;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-item.active {
+    font-size: 2.5cqw;
+    font-weight: 800;
+}
+html[lang="ar"]:not(.dark) .bottom .nav-icon svg {
+    width: 6.1cqw;
+    height: 6.1cqw;
+}
+/* END R04 */
+
+
+/* ============================================================
+   39. R05 - ENGLISH DARK ONLY
+   R02, R03 and R04 retained without modification.
+   ============================================================ */
+html.dark[lang="en"] .home {
+    background: radial-gradient(ellipse at 85% 20%, #104b47 0%, transparent 38%), linear-gradient(180deg,#082e34 0%,#032e2e 33%,#002927 65%,#002d29 100%);
+}
+html.dark[lang="en"] .hero {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 32.5%;
+    background-image: url('../assets/home-hero-en-dark.webp');
+    background-position: center top;
+    background-size: 100% 100%;
+    -webkit-mask-image: linear-gradient(#000 85%, transparent 100%);
+    mask-image: linear-gradient(#000 85%, transparent 100%);
+}
+html.dark[lang="en"] .hero::after {
+    content: '';
+    background: linear-gradient(90deg,rgba(2,35,39,.52),rgba(2,35,39,.16) 44%,transparent 67%);
+}
+html.dark[lang="en"] .hero-waves {
+    display: block;
+    top: 24.2%;
+    height: 9.4%;
+    background-image: url('../assets/home-hero-waves-dark.svg');
+    background-size: 100% 100%;
+    opacity: 1;
+}
+html.dark[lang="en"] header .qf { width: 21%; }
+html.dark[lang="en"] header .jood { width: 25%; }
+html.dark[lang="en"] .bell {
+    background: linear-gradient(145deg,rgba(67,116,116,.72),rgba(8,45,46,.88));
+    border: 1px solid rgba(186,228,224,.48);
+    box-shadow: inset 0 1px 1.5cqw #ffffff20,0 .8cqw 2cqw #0004;
+}
+html.dark[lang="en"] .greeting { top: 11.7%; width: 53%; }
+html.dark[lang="en"] .greeting small { font-size: 2.1cqw; letter-spacing: .65cqw; }
+html.dark[lang="en"] .greeting h1 { font-size: 7.5cqw; font-weight: 800; line-height: 1.08; }
+html.dark[lang="en"] .greeting p { font-size: 3.2cqw; line-height: 1.32; color: #f1f7f6; }
+html.dark[lang="en"] .search {
+    background: linear-gradient(160deg,rgba(40,92,88,.94),rgba(6,48,47,.96));
+    border: 1px solid #82b9b3;
+    box-shadow: inset 0 1px 1.4cqw #ffffff19,0 1.2cqw 3cqw #0005;
+    backdrop-filter: blur(8px);
+}
+html.dark[lang="en"] .search input::placeholder { color: #e7f2f0; }
+html.dark[lang="en"] .search button { color: #fff; }
+html.dark[lang="en"] .digital {
+    border: 1px solid #65b8aa;
+    box-shadow: 0 0 2cqw #3ccbb32b,0 1.5cqw 3.5cqw #0005;
+}
+html.dark[lang="en"] .quick .nav-icon {
+    height: 10.4cqw;
+    background: linear-gradient(145deg,#245953,#0c3634);
+    border: 1px solid #6ba49b80;
+    box-shadow: inset 0 1px 1.2cqw #ffffff13,0 .5cqw 1.4cqw #0003;
+}
+html.dark[lang="en"] .quick .nav-item { font-size: 2.6cqw; font-weight: 700; }
+html.dark[lang="en"] .quick svg { width: 6.5cqw; height: 6.5cqw; }
+html.dark[lang="en"] .section-head h2 { font-size: 4.2cqw; font-weight: 800; color: #fff; }
+html.dark[lang="en"] .section-head button { color: #ff902c; }
+html.dark[lang="en"] .tiles button,
+html.dark[lang="en"] .category-tile,
+html.dark[lang="en"] .offers > * {
+    border-color: #a1d4cd80;
+    box-shadow: 0 .8cqw 2cqw #0004;
+}
+html.dark[lang="en"] .dots button { background: #658581; }
+html.dark[lang="en"] .dots button.active { background: #fff; }
+html.dark[lang="en"] .waves,
+html.dark[lang="en"] .bottom-waves {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 13.5%;
+    border-radius: 0;
+    transform: none;
+    opacity: 1;
+    background-image: url('../assets/home-bottom-waves-dark.svg');
+    background-position: center bottom;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+html.dark[lang="en"] .bottom {
+    background: linear-gradient(165deg,rgba(26,77,72,.94),rgba(3,36,35,.96));
+    border: 1px solid #87c7bd;
+    box-shadow: inset 0 1px 1.3cqw #ffffff20,0 1.2cqw 3cqw #0006;
+    backdrop-filter: blur(10px);
+}
+html.dark[lang="en"] .bottom .nav-item { font-size: 2.45cqw; }
+html.dark[lang="en"] .bottom .nav-icon svg { width: 5.9cqw; height: 5.9cqw; }
+html.dark[lang="en"] .bottom .nav-item.active,
+html.dark[lang="en"] .bottom a[aria-current="page"] {
+    background: linear-gradient(145deg,#12a88b,#00725f 55%,#00483c);
+    box-shadow: inset 0 1px 1.2cqw #ffffff40,0 0 1.5cqw #15c8a333;
+}
+html.dark[lang="en"] .indicator { display: none; }
+/* END R05 */
+
+/* R06 - ARABIC DARK ONLY */
+html.dark[lang="ar"] .home { background: linear-gradient(180deg,#032827,#002522 70%,#002e29); }
+html.dark[lang="ar"] .hero { top:0; height:31.8%; background-size:100% 100%; background-position:center top; mask-image:linear-gradient(#000 88%,transparent); -webkit-mask-image:linear-gradient(#000 88%,transparent); }
+html.dark[lang="ar"] .hero::after { content:''; background:linear-gradient(90deg,#03282766,transparent 65%); }
+html.dark[lang="ar"] .hero-waves { display:block; top:24.2%; height:10%; background-image:url('../assets/home-hero-waves-dark.svg'); }
+html.dark[lang="ar"] .greeting { top:11.7%; left:5%; width:48%; }
+html.dark[lang="ar"] .greeting h1 { font-size:5.3cqw; font-weight:900; line-height:1.15; white-space:nowrap; width:max-content; margin-bottom:2cqw; }
+html.dark[lang="ar"] .greeting p { font-size:3.35cqw; line-height:1.17; white-space:nowrap; color:#fff; }
+html.dark[lang="ar"] .greeting i { margin-top:2.2cqw; }
+html.dark[lang="ar"] .search { top:27.1%; height:3.9%; left:7.2%; right:7.2%; background:linear-gradient(160deg,#124c46f5,#032e2cf5); border-color:#83c6bd; }
+html.dark[lang="ar"] .search input { font-size:3.05cqw; }
+html.dark[lang="ar"] .search input::placeholder { color:#eef8f6; }
+html.dark[lang="ar"] .digital { top:32.9%; height:14.4%; border:1px solid #37c9b4; box-shadow:0 0 2cqw #20c8aa40; }
+html.dark[lang="ar"] .quick { top:48.8%; gap:2.2cqw; }
+html.dark[lang="ar"] .quick .nav-icon { width:96%; height:7.8cqw; margin-bottom:1cqw; background:linear-gradient(145deg,#07584d,#03332e); border-color:#159c89; border-radius:3.5cqw; }
+html.dark[lang="ar"] .quick svg { width:6.1cqw; height:6.1cqw; }
+html.dark[lang="ar"] .quick .nav-item { font-size:2.35cqw; font-weight:700; white-space:nowrap; }
+html.dark[lang="ar"] .quick .nav-label { width:max-content; white-space:nowrap; }
+html.dark[lang="ar"] .categories { top:55.5%; }
+html.dark[lang="ar"] .featured { top:68.2%; }
+html.dark[lang="ar"] .section-head h2 { font-size:4.1cqw; font-weight:900; }
+html.dark[lang="ar"] .section-head .see-all { font-size:3.1cqw; color:#ff7900; }
+html.dark[lang="ar"] .tiles button, html.dark[lang="ar"] .offers > * { border-color:#b9dcd4; }
+html.dark[lang="ar"] .tiles button { height:18.2cqw; }
+html.dark[lang="ar"] .offers { height:30.6cqw; }
+html.dark[lang="ar"] .dots { top:86.5%; }
+html.dark[lang="ar"] .bottom-waves { bottom:0; left:0; right:0; width:100%; height:14.5%; border-radius:0; transform:none; opacity:1; background-image:url('../assets/home-bottom-waves-dark.svg'); background-size:100% 100%; }
+html.dark[lang="ar"] .bottom { bottom:3.6%; height:6.1%; background:linear-gradient(160deg,#164d46ed,#032a27f5); border-color:#83bdb5; box-shadow:inset 0 1px 1.2cqw #ffffff22,0 1cqw 3cqw #0005; }
+html.dark[lang="ar"] .bottom .nav-item { font-size:2.45cqw; font-weight:700; }
+html.dark[lang="ar"] .bottom .nav-icon svg { width:6cqw; height:6cqw; }
+html.dark[lang="ar"] .bottom .nav-item.active { flex:1.12; border:1px solid #1bc6a8; background:linear-gradient(160deg,#00977e,#00473b 65%,#00332c); }
+html.dark[lang="ar"] .bottom .has-badge .nav-icon::after { right:auto; left:-.8cqw; }
+html.dark[lang="ar"] .indicator { display:none; }
+/* END R06 */
